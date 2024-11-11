@@ -7,11 +7,14 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 ### Challenge 1: Ensuring Seamless Front-End and Back-End Integration
 
 - **Challenges**:
- 
+  - Aligning data flow and response times between the front-end and back-end to ensure a smooth user experience.
+  - Handling large volumes of data efficiently in real-time without slowing down the user interface.
+
 - **Proposed Solutions**:
+  - Manage communication between the front-end and back-end.
 
 - **Current Progress**:
-
+  - Attempt to establish communication
 
 ---
 

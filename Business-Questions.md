@@ -12,9 +12,11 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 
 - **Proposed Solutions**:
   - Manage communication between the front-end and back-end.
+  - Establish a caching system for frequently accessed data to improve loading times.
 
 - **Current Progress**:
-  - Attempt to establish communication
+  - Attempt to establish communication.
+  - Cache implementation is underway for the most frequently requested data points to reduce server load.
 
 ---
 

@@ -4,20 +4,24 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 
 ---
 
-### Challenge 1: 
+### Challenge 1: Limited Availability of Singaporean Renewable Energy Companies' ESG Data
 
-- **Business Question**: 
+- **Business Question**: How can we gather sufficient ESG data from renewable energy companies to ensure comprehensive and reliable analysis, given the limited number of such companies in Singapore?
 
 - **Challenges**:
-  - 
+  - There are few renewable energy companies based in Singapore with publicly available ESG reports, limiting the dataset's scope and potentially affecting the relevance and robustness of the analysis.
 
 - **Proposed Solution**:
-  - 
+  - Broaden the data scope to include ESG reports from renewable energy companies worldwide, focusing on global leaders in the sector.
+  - Prioritize companies with comprehensive ESG reporting aligned with recognized standards (such as GRI or SASB) to maintain consistency and comparability.
 
 - **Current Progress**:
-  - 
+  - Collected ESG reports from a diverse range of renewable energy companies globally, ensuring the inclusion of high-quality data for analysis.
+  - Preliminary review of collected reports shows a broad representation of key ESG metrics across various companies and regions.
 
 - **Expected Outcome**:
+  - Develop a more robust and generalizable ESG analysis framework based on global renewable energy industry leaders, providing valuable insights and benchmarks that can be adapted for the Singaporean context if data becomes available in the future.
+
 ---
 
 ### Challenge 2: Ensuring Seamless Front-End and Back-End Integration

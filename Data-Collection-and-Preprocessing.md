@@ -22,11 +22,8 @@ This section provides an overview of the data sources, data collection process, 
 - **Text Cleaning**:
   - Removed non-text elements such as images, tables, and footnotes from PDF reports.
   - Standardized text encoding and removed any special characters or symbols that may interfere with NLP processing.
-  
-### 4. Tools and Libraries Used
 
-
-### 5. Challenges and Solutions
+### 4. Challenges and Solutions
 
 - **Challenge**: Variability in report formats and terminology across companies.
   - **Solution**: Created a flexible preprocessing pipeline that adapts to different document structures and utilizes industry-specific keywords.

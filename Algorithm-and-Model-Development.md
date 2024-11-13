@@ -1,21 +1,18 @@
-非常感谢您的认可！以下是进一步详细和检查后的项目Wiki内容，确保每个部分准确无误。
+# Project Backend Wiki Documentation
 
----
-
-# 项目后端 Wiki 文档
-
-## 目录
-1. [后端简介](#项目简介)
+## Table of Contents
+1. [Backend Overview](#project-overview)
 2. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
    - [Tools and Libraries Used](#tools-and-libraries-used)
 3. [Algorithm and Model Development](#algorithm-and-model-development)
-4. [文件结构](#文件结构)
-5. [配置说明](#配置说明)
+4. [File Structure](#file-structure)
+5. [Configuration Details](#configuration-details)
 
 ---
 
-### 后端简介
-后端的主要功能是从PDF文件中提取文本和图像信息，并进行分析、分类及量化总结。具体步骤包括数据收集、关键词检索、文本摘要生成、可视化、OCR图像处理和JSON格式化。这些功能适用于在研究或业务场景中，快速、准确地处理大量文本类文档。
+### Backend Overview
+
+This project’s backend focuses on extracting, analyzing, classifying, and summarizing text and images from PDF documents. The core workflow involves data extraction, keyword retrieval, text summarization, data visualization, OCR image processing, and JSON formatting. These functionalities are essential for handling large volumes of text-based documents in both research and business contexts, providing accurate and streamlined document analysis.
 
 ---
 
@@ -23,11 +20,11 @@
 
 #### Tools and Libraries Used
 
-在数据收集与预处理过程中，以下工具和库为关键组成部分：
+The following tools and libraries were crucial in data collection and preprocessing steps:
 
-- **pdfplumber**: 一个功能强大的Python库，用于从PDF文件中精确提取文本内容。pdfplumber保留了PDF原有的布局和格式，适合跳过表格内容并逐页读取文本。
-  - **用途**: 用于遍历PDF文件的每一页，提取所需文本内容。
-  - **示例代码**：
+- **pdfplumber**: A robust Python library designed for extracting text from PDF files. Pdfplumber is capable of preserving the document layout, skipping tables, and reading content page-by-page.
+  - **Use**: Iterates through each page of the PDF to extract text content.
+  - **Example Code**:
     ```python
     import pdfplumber
 
@@ -39,9 +36,9 @@
         return text
     ```
 
-- **PyPDF2**: 该库用于读取PDF文件并操作页面，支持解析和获取文本。PyPDF2在多文件处理和文本提取过程中提供了基本的PDF操作功能。
-  - **用途**: 用于增强PDF文件的基本操作，如读取和解析页面文本。
-  - **示例代码**：
+- **PyPDF2**: A library for reading and manipulating PDF files, particularly useful for parsing pages and extracting text content. PyPDF2 plays a key role in handling multi-file processing.
+  - **Use**: Enhances PDF processing operations like reading and parsing pages.
+  - **Example Code**:
     ```python
     import PyPDF2
 
@@ -55,9 +52,9 @@
         return text
     ```
 
-- **Transformers (Hugging Face)**: Transformers库提供了T5模型和其他自然语言处理模型。T5模型特别适合于生成文本摘要，是此项目的核心部分。
-  - **用途**: 用于加载T5模型，对提取的文本生成简洁的摘要。
-  - **示例代码**：
+- **Transformers (Hugging Face)**: This library provides T5 and other NLP models. T5 is particularly suited for generating text summaries, a central function in this project.
+  - **Use**: Loads the T5 model to generate concise summaries of extracted text.
+  - **Example Code**:
     ```python
     from transformers import pipeline
 
@@ -67,15 +64,14 @@
         return summary[0]['summary_text']
     ```
 
-- **SentencePiece**: 用于支持T5模型的分词，确保文本能够被高效处理。
-  - **用途**: 支持文本分词，为T5模型的输入数据提供结构化的分词处理。
+- **SentencePiece**: A library for text tokenization, which supports structured tokenization for the T5 model, ensuring text is processed efficiently.
 
-- **Accelerate**: 一个加速库，用于T5模型的推理阶段，显著提高大规模文本数据处理速度。
-  - **用途**: 支持模型的推理加速，提高数据处理的效率。
+- **Accelerate**: This library speeds up inference, enabling efficient processing of large volumes of text.
+  - **Use**: Supports fast model inference, optimizing processing speed.
 
-- **pandas**: 一个高效的数据操作和分析库，用于将提取文本存储为DataFrame格式，便于后续分析。
-  - **用途**: 将提取的文本数据结构化存储为DataFrame，便于数据操作和分析。
-  - **示例代码**：
+- **pandas**: A high-performance data manipulation and analysis library used to store extracted text in a DataFrame format, facilitating further analysis.
+  - **Use**: Organizes extracted text into a DataFrame, allowing for efficient manipulation and storage.
+  - **Example Code**:
     ```python
     import pandas as pd
 
@@ -84,12 +80,12 @@
         return df
     ```
 
-- **numpy 和 scipy**: 提供数值运算和统计分析功能，在文本数据分析和转换中提供支持。
-  - **用途**: 用于数值处理和数据统计分析，辅助数据转换和处理。
+- **numpy and scipy**: These libraries support numerical and statistical functions, aiding in data transformation and processing.
+  - **Use**: Provides support for numerical data processing and transformation in text analysis.
 
-- **matplotlib 和 seaborn**: 主要用于数据可视化，生成关键词的分布图表，以便分析文本中的模式。
-  - **用途**: 生成关键词频率和分布图表，帮助分析关键词在文本中的出现频率和分布情况。
-  - **示例代码**：
+- **matplotlib and seaborn**: Visualization libraries for creating distribution and frequency charts, helping to reveal patterns in the text data.
+  - **Use**: Generates frequency and distribution charts of keywords, helping analyze their occurrence in text.
+  - **Example Code**:
     ```python
     import matplotlib.pyplot as plt
     import seaborn as sns
@@ -101,49 +97,49 @@
         plt.show()
     ```
 
-- **Google Colab Integration**: 使用Google Colab挂载Google Drive，实现文件在云端的存取。
-  - **用途**: 通过云端文件访问和存储，提高项目文件的管理效率。
+- **Google Colab Integration**: Google Drive is mounted through Colab to enable cloud-based file access and management.
+  - **Use**: Enhances file storage and access efficiency for cloud-based processing.
 
-- **dotenv**: 从 `.env` 文件加载API密钥和URL等环境变量，确保API调用安全。
-  - **用途**: 加载和管理API配置信息，保障API访问的安全性。
+- **dotenv**: Loads environment variables like API keys and URLs from `.env` files to ensure secure API access.
+  - **Use**: Manages API configuration and access securely.
 
-- **openai**: 使用OpenAI API进行OCR（光学字符识别），将PDF页面图像转换为可处理的JSON格式。
-  - **用途**: 使用OCR将图像转换为结构化JSON文本，以便进一步分析。
+- **openai**: Uses the OpenAI API for OCR (Optical Character Recognition) to convert PDF images to JSON format, facilitating structured data extraction.
+  - **Use**: Transforms image-based text to JSON format, enabling further structured analysis.
 
 ---
 
 ### Algorithm and Model Development
 
-在算法和模型开发阶段，本项目结合了多种自然语言处理与文本分类模型，以实现文档内容的自动化提取、分类与量化总结。以下为主要步骤：
+In the algorithm and model development stage, this project combines various NLP and text classification models to automate content extraction, classification, and summary creation. Here’s an overview of each key step:
 
-1. **PDF 文本提取与清理**
-   - 使用`pdfplumber`和`PyPDF2`对PDF页面内容逐页提取，并对提取的文本进行清理，去除多余字符和空格，以适应后续的自然语言处理。
-   - **示例代码**：
+1. **PDF Text Extraction and Cleaning**
+   - `pdfplumber` and `PyPDF2` extract content from each page, then the extracted text is cleaned by removing extra characters and spaces to prepare it for NLP tasks.
+   - **Example Code**:
      ```python
      def clean_text(text):
          return text.replace('\n', ' ').strip()
      ```
 
-2. **关键词提取**
-   - 使用`search_for_keywords()`函数提取文本中预定义的关键词（如“data”、“model”、“climate”等），便于进行定向分析和信息检索。
-   - **示例代码**：
+2. **Keyword Extraction**
+   - `search_for_keywords()` function searches for predefined keywords (e.g., “data,” “model,” “climate”) in the text, enabling targeted analysis.
+   - **Example Code**:
      ```python
      def search_for_keywords(text, keywords):
          results = {keyword: text.count(keyword) for keyword in keywords}
          return results
      ```
 
-3. **文本摘要生成**
-   - 通过Hugging Face的T5模型生成文档摘要，为文档分析提供简洁、准确的内容概览。`summarize_text()` 函数负责将提取文本输入T5模型，生成相应的摘要。
-   - **示例代码**：
+3. **Text Summarization**
+   - Text summaries are generated using the T5 model, providing a concise, accurate overview of the content. The `summarize_text()` function applies T5 to the extracted text.
+   - **Example Code**:
      ```python
      def generate_summary(text):
          return summarizer(text, max_length=100, min_length=30, do_sample=False)[0]['summary_text']
      ```
 
-4. **OCR 图像处理与 JSON 转换**
-   - 使用 `encode_image()` 将图像转换为base64格式，再调用OpenAI API执行OCR，将识别结果转换为JSON格式。
-   - **示例代码**：
+4. **OCR Image Processing and JSON Conversion**
+   - `encode_image()` encodes images as base64, then the OpenAI API performs OCR and outputs the text as JSON for further analysis.
+   - **Example Code**:
      ```python
      import base64
 
@@ -152,9 +148,9 @@
              return base64.b64encode(image_file.read()).decode('utf-8')
      ```
 
-5. **ESG-BERT 模型分类**
-   - 使用预训练的ESG-BERT模型将文本内容自动分类到对应的ESG主题，帮助分析不同文本在ESG方面的表现。
-   - **示例代码**：
+5. **ESG-BERT Model Classification**
+   - The ESG-BERT model categorizes extracted text into ESG-related themes, supporting detailed, topic-specific analysis.
+   - **Example Code**:
      ```python
      from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
@@ -162,30 +158,59 @@
      model = AutoModelForSequenceClassification.from_pretrained("nbroad/ESG-BERT")
      ```
 
-6. **文本摘要与ROUGE分数计算**
-   - 使用BART模型生成各分类文本的摘要，并计算ROUGE分数衡量摘要质量。ROUGE分数用于评估自动生成摘要与人工摘要的相似度。
-   - **示例代码**：
+6. **Text Summarization and ROUGE Score Calculation**
+   - Summaries for each theme are generated using the BART model, and ROUGE scores are calculated to evaluate summary quality against a reference summary.
+   - **Example Code**:
      ```python
      from transformers import pipeline
      summarizer = pipeline("summarization", model="facebook/bart-large-cnn")
      ```
 
-7. **量化总结与存储**
-   - 生成的量化总结以CSV格式存储，为不同的ESG主题生成了统计结果，以便后续分析和使用。
+7. **Quantitative Summary Storage**
+   - The final quantified summaries are stored in CSV format, which includes categorization results and summaries for each ESG theme, ready for further analysis.
 
 ---
 
-### 文件结构
+### File Structure
 
-项目文件结构如下，便于理解每个文件的用途和存储路径：
+The following project file structure shows the purpose and organization of each file and directory:
 
 ```
 project_directory/
-├── pdf_text_analysis.ipynb                  # PDF文本分析脚本
-├── ocr_json_extraction.py                   # OCR 图像处理与JSON提取
-├── esg_classification_and_summary.py        # ESG-BERT 模型分类与摘要
-├── config.ini                               # 配置文件，包含路径和调试模式
-├── output/                                  # 输出目录
-│   └── PDF_Name/                            # 每个PDF的单独输出文件夹
-│       ├── extracted_images/                # 提取的图像文件夹
-│       └── rendered_pages/                  # 渲
+├── pdf_text_analysis.ipynb                  # PDF text analysis script
+├── ocr_json_extraction.py                   # OCR image processing and JSON extraction
+├── esg_classification_and_summary.py        # ESG-BERT classification and summarization
+├── config.ini                               # Configuration file with paths and debug mode
+├── output/                                  # Output directory
+│   └── PDF_Name/                            # Individual output folder for each PDF
+│       ├── extracted_images/                # Folder for extracted images
+│       └── rendered_pages/                  # Folder for rendered page images
+└── summaries/                               # Folder for quantitative summary files
+```
+
+---
+
+### Configuration Details
+
+**config.ini**: This file sets up basic paths and debugging options for the project.
+
+```ini
+[Paths]
+input_path = input/pdfs/
+output_path = output/
+json_output_path = summaries/
+
+[Settings]
+debug_mode = True
+```
+
+**.env file**: Stores API keys and basic URLs securely for OCR and other API operations.
+
+```
+API_KEY=your_api_key_here
+BASE_URL=https://api.openai.com/v1/...
+```
+
+---
+
+This documentation provides a comprehensive overview of the tools, libraries, and processes within the project’s backend. It should help team members and end-users navigate and work effectively with the project.

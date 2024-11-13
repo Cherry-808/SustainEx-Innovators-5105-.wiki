@@ -4,7 +4,23 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 
 ---
 
-### Challenge 1: Ensuring Seamless Front-End and Back-End Integration
+### Challenge 1: 
+
+- **Business Question**: 
+
+- **Challenges**:
+  - 
+
+- **Proposed Solution**:
+  - 
+
+- **Current Progress**:
+  - 
+
+- **Expected Outcome**:
+---
+
+### Challenge 2: Ensuring Seamless Front-End and Back-End Integration
 
 - **Challenges**:
   - Aligning data flow and response times between the front-end and back-end to ensure a smooth user experience.
@@ -20,7 +36,7 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 
 ---
 
-### Challenge 2: Developing a Reliable ESG Scoring System
+### Challenge 3: Developing a Reliable ESG Scoring System
 
 - **Business Question**: How can we create a consistent and reliable ESG scoring system that accurately reflects the sustainability performance of renewable energy companies?
 
@@ -39,6 +55,28 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 
 - **Expected Outcome**:
   - Provide a reliable and comparable ESG scoring system for renewable energy companies, helping investors, regulators, and companies assess sustainability performance.
+
+---
+
+### Challenge 4: Front-End Display Issues in Final Analysis Report
+
+- **Business Question**: How can we ensure that all components of the final ESG analysis report, including the dashboard and label rating charts, display correctly on the front end?
+
+- **Challenges**:
+  - While the ESG score bar chart is displaying as expected, the dashboard and bar charts for label ratings are not rendering correctly on the front end.
+  - Potential compatibility issues with the visualization library or data binding errors might be preventing certain visual elements from loading as intended.
+
+- **Proposed Solution**:
+  - Investigate front-end visualization libraries and verify compatibility with the current framework.
+  - Debug the data flow to ensure that all necessary data for the dashboard and label rating charts is being correctly passed to the front end.
+  - Test different rendering methods and alternative libraries if necessary, to improve visualization compatibility.
+
+- **Current Progress**:
+  - Identified that data for the dashboard and label rating charts is reaching the front end but encountering display issues upon rendering.
+  - Currently testing various visualization libraries and debugging data binding to resolve rendering issues.
+
+- **Expected Outcome**:
+  - Ensure that all visual components in the final ESG analysis report, including the ESG score chart, dashboard, and label rating bar charts, display correctly on the front end, providing users with a comprehensive and accessible analysis report.
 
 ---
 

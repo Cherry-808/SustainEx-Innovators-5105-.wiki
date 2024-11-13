@@ -5,7 +5,7 @@
 # 项目后端 Wiki 文档
 
 ## 目录
-1. [项目简介](#项目简介)
+1. [后端简介](#项目简介)
 2. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
    - [Tools and Libraries Used](#tools-and-libraries-used)
 3. [Algorithm and Model Development](#algorithm-and-model-development)
@@ -14,8 +14,8 @@
 
 ---
 
-### 项目简介
-本项目后端的主要功能是从PDF文件中提取文本和图像信息，并进行分析、分类及量化总结。具体步骤包括数据收集、关键词检索、文本摘要生成、可视化、OCR图像处理和JSON格式化。这些功能适用于在研究或业务场景中，快速、准确地处理大量文本类文档。
+### 后端简介
+后端的主要功能是从PDF文件中提取文本和图像信息，并进行分析、分类及量化总结。具体步骤包括数据收集、关键词检索、文本摘要生成、可视化、OCR图像处理和JSON格式化。这些功能适用于在研究或业务场景中，快速、准确地处理大量文本类文档。
 
 ---
 

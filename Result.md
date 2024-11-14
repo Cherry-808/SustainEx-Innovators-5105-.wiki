@@ -78,6 +78,11 @@ The key competitors in the new energy sector include companies involved in energ
 ### High-Quality Visualizations and Interpretations
 
 ![ESG Dashboard](https://picture.gptkong.com/20241114/172057753fd08d4453b482f21786d9b5e9.jpg)
+![ESG bar chart](https://picture.gptkong.com/20241114/17240558b52a4d4303a3d2796242016c07.jpg)
+![ESG line chart](https://picture.gptkong.com/20241114/172523566c365948d69c39823c39f93fab.jpg)
+![Correlation Heat maps show the correlation between ESG scores and financial metrics](https://picture.gptkong.com/20241114/1729a2fbe0a91e4f0ea97dae4db72ca82d.png)
+![](https://picture.gptkong.com/20241114/1731ee64eca38e4787ad7b85b9c6de235c.jpg)
+![](https://picture.gptkong.com/20241114/1731cf8d411b154d04be18cc5ee1edf889.jpg)
 
 ### Strong Connections to Business Questions
 

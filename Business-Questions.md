@@ -50,7 +50,7 @@ As the primary technical challenges of ESG data extraction and analysis have bee
 - **Proposed Solution**:
   - Categorize metrics into labels to standardize across companies.
   - Under each label, map different metrics from various companies for easier comparison.
-  - Use GPT to score each label by aggregating scores from individual metrics within each category.
+  - Use AI to score each label by aggregating scores from individual metrics within each category.
   - Apply a scoring system that assigns weighted scores for each label to generate a comprehensive ESG score.
 
 - **Current Progress**:

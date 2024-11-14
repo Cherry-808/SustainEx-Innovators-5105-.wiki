@@ -1,17 +1,17 @@
 # **Automated ESG Data Extraction and Performance Analysis**
 
 ## Table of Contents
-1. [Preprocessing project overview](#1. Preprocessing-project-overview)
-2. [Business Understanding](#2. business-understanding)
-3. [Data Collection and Preprocessing](#3. data-collection-and-preprocessing)
-4. [Annotation Process](#4. Annotation-for-Model-Training)
-5. [Data Cleaning and SQL Processing](#5. data-cleaning-and-sql-processing)
-6. [Data Storage](#6. data-storage)
-7. [Future Work](#7. future-work)
+1. [Preprocessing project overview](#Preprocessing-project-overview)
+2. [Business Understanding](#business-understanding)
+3. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
+4. [Annotation Process](#Annotation-for-Model-Training)
+5. [Data Cleaning and SQL Processing](#data-cleaning-and-sql-processing)
+6. [Data Storage](#data-storage)
+7. [Future Work](#future-work)
 
 ---
 
-## 1. Preprocessing project overview
+## Preprocessing project overview
 
 ### Background
 To build a robust foundation for ESG analysis, data was sourced from a variety of reputable ESG reporting frameworks and industry standards. Key data sources included the CDP (formerly Carbon Disclosure Project) data, Global Reporting Initiative (GRI) standards, and the core ESG indicators recommended by the Singapore Exchange (SGX). Additionally, annual ESG or sustainability reports published directly on company websites provided company-specific data necessary for a comprehensive analysis.
@@ -21,7 +21,7 @@ To prepare the data for natural language processing (NLP) tasks, several preproc
 
 ---
 
-## 2. Business Understanding for Data
+## Business Understanding for Data
 
 ### Problem Statement
 The lack of standardization in ESG reports results in inefficient and costly manual extraction processes. This project seeks to create an automated ESG extraction pipeline to improve both the speed and accuracy of data collection.
@@ -39,7 +39,7 @@ The project will be considered successful if it achieves:
 
 ---
 
-## 3. Data Collection and Preprocessing
+## Data Collection and Preprocessing
 
 ### Data Sources and Collection
 
@@ -175,7 +175,7 @@ The Data Quality Assessment outlines the processes for evaluating and maintainin
 ---
 
 
-### 4. Annotation for Model Training
+### Annotation for Model Training
 
 #### Annotation Framework
 To create a standardized and reliable approach to ESG data analysis, the annotation framework aligns with the **Singapore Exchange (SGX)** and **Global Reporting Initiative (GRI)** standards. This framework categorizes data into three core ESG domains:
@@ -274,7 +274,7 @@ To ensure the accuracy and reliability of annotations, we implemented a multi-st
 
 ---
 
-## 5. Data Cleaning and SQL Processing
+## Data Cleaning and SQL Processing
 
 ### Data Cleaning Process
 
@@ -328,7 +328,7 @@ YTL PowerSeraya   | 3
 
 ---
 
-## 6. Data Storage
+## Data Storage
 
 ### Database and Storage Design
 The cleaned and annotated data is stored in a SQL database, facilitating structured querying and future analysis. Storage structure:
@@ -351,7 +351,7 @@ pg_dump -U username -d esg_database > esg_backup_$(date +%F).sql
 
 ---
 
-## 7. Future Work
+## Future Work
 
 ### Additional Functionalities
 1. **Multilingual NLP Models**: Expanding model capability to process reports in various languages.

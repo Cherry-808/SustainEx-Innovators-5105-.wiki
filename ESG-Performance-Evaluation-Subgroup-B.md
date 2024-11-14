@@ -26,6 +26,17 @@ To account for the unique aspects of the new energy industry, additional metrics
 
 Each dimension is subdivided, enabling a more granular assessment that reflects the distinct contributions of different ESG practices within companies.
 
+### Renewable Energy Sector ESG Benchmark Table:
+
+| **ESG Category**            | **Metric**                                 | **Industry Benchmark** | **Top Performer**           | **Score Range**  |
+|-----------------------------|--------------------------------------------|-------------------------|-----------------------------|------------------|
+| **Environmental (E)**       | GHG Emissions Reduction                    | -10% annually           | -30% annually               | 0-100            |
+|                             | Energy Sourcing from Renewables            | 60% renewable           | 90% renewable               | 0-100            |
+|                             | Waste Reduction                            | 10% annually            | 20% annually                | 0-100            |
+| **Social (S)**              | Community Engagement                       | 5 initiatives/year      | 10+ initiatives/year        | 0-100            |
+|                             | Health & Safety (Incident Rate)            | <1 per 1,000 employees  | 0 incidents                 | 0-100            |
+| **Governance (G)**          | Board Diversity                            | 30% female representation| Gender parity (50%)        | 0-100            |
+|                             | Reporting Transparency (GRI/SASB)          | Yes, with external audits | Full integration of third-party audits | 0-100 |
 
 
 ---

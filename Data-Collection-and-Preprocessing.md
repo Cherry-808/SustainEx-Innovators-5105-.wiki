@@ -55,6 +55,10 @@ To ensure data relevance and coverage, ESG reports were collected from Singapore
 - **Global Reporting Initiative (GRI)**: Providing a global standard for ESG topics.
 - **SASB Standards**: Offering industry-specific standards for comprehensive ESG reporting.
 
+
+
+
+
 #### Data Collection Example
 Using `pdfplumber` for efficient extraction of textual data from PDF reports, and storing the raw text in a database for preprocessing:
 
@@ -75,6 +79,108 @@ text_keppel = extract_text_from_pdf("Keppel_ESG_Report.pdf")
 ```
 
 ---
+
+
+
+
+
+## Data Understanding
+
+### 3.1 Data Sources
+The data for this project has been collected from various ESG reports provided by Singaporean and international companies. These reports are structured in alignment with recognized ESG frameworks, including the Global Reporting Initiative (GRI) standards, Singapore Exchange (SGX) ESG indicators, and the Sustainability Accounting Standards Board (SASB) guidelines. The data encompasses critical ESG metrics, categorized into Environmental, Social, and Governance (ESG) dimensions to facilitate comprehensive analysis.
+
+### 3.2 Data Dictionary
+The Data Dictionary below defines each field in the ESG dataset, detailing their descriptions, data types, and significance for the analysis. This structure enables consistent data interpretation and supports targeted ESG analysis.
+
+| Field Name         | Description                                                                                      | Data Type | Importance in ESG Analysis                                           |
+|--------------------|--------------------------------------------------------------------------------------------------|-----------|-----------------------------------------------------------------------|
+| `Index_class`      | High-level ESG category, classifying topics into "Environmental," "Social," or "Governance."     | Text      | Organizes ESG metrics, enabling focused analysis within each sustainability domain. |
+| `Topic`            | Describes specific ESG metrics, such as "Greenhouse Gas Emissions," "Employee Health and Safety," or "Board Independence." | Text      | Represents individual ESG indicators, essential for assessing and comparing companies' sustainability initiatives. |
+| `Unit_of_Measure`  | The unit in which data for each topic is measured, such as metric tons, percentage, or gigajoules. | Text      | Standardizes measurement units, allowing for meaningful comparisons across different topics and categories. |
+| `Reporting_Frequency` | Specifies the reporting frequency for each metric (e.g., quarterly, annually).               | Text      | Provides context for trend analysis by aligning data with reporting cycles. |
+| `Data_Source`      | The origin of each data point, such as "Company Report," "Third-party Audit," or "Survey."       | Text      | Assesses data reliability and transparency, helping to evaluate the credibility of ESG metrics. |
+| `Last_Updated`     | Date of the most recent update for each data entry.                                              | Date      | Ensures the analysis uses the most current data, supporting relevance and accuracy in time-sensitive reporting. |
+
+**Sample Data Entries**:
+1. **Environmental**  
+   - `Topic`: Greenhouse Gas Emissions  
+   - `Unit_of_Measure`: Metric tons of CO₂e  
+   - `Reporting_Frequency`: Annually  
+   - `Data_Source`: Company Sustainability Report  
+   - `Last_Updated`: 2023-06-30  
+
+2. **Social**  
+   - `Topic`: Employee Health and Safety  
+   - `Unit_of_Measure`: Percentage of incidents per 1,000 employees  
+   - `Reporting_Frequency`: Quarterly  
+   - `Data_Source`: Internal Health and Safety Audit  
+   - `Last_Updated`: 2023-09-15  
+
+3. **Governance**  
+   - `Topic`: Board Independence  
+   - `Unit_of_Measure`: Percentage of independent board members  
+   - `Reporting_Frequency`: Annually  
+   - `Data_Source`: Corporate Governance Report  
+   - `Last_Updated`: 2023-04-20  
+
+4. **Environmental**  
+   - `Topic`: Water Consumption  
+   - `Unit_of_Measure`: Cubic meters  
+   - `Reporting_Frequency`: Annually  
+   - `Data_Source`: Environmental Impact Assessment  
+   - `Last_Updated`: 2023-07-01  
+
+5. **Social**  
+   - `Topic`: Gender Diversity  
+   - `Unit_of_Measure`: Percentage of female employees  
+   - `Reporting_Frequency`: Annually  
+   - `Data_Source`: Company HR Records  
+   - `Last_Updated`: 2023-08-01  
+
+6. **Governance**  
+   - `Topic`: Anti-Corruption Training Completion  
+   - `Unit_of_Measure`: Percentage of employees trained  
+   - `Reporting_Frequency`: Biannually  
+   - `Data_Source`: Internal Training Records  
+   - `Last_Updated`: 2023-03-31  
+
+This Data Dictionary provides clear guidance on each ESG metric, supporting standardized analysis and enabling meaningful insights for stakeholders.
+
+### 3.3 Data Quality Assessment
+
+The Data Quality Assessment outlines the processes for evaluating and maintaining the integrity of the ESG dataset. The assessment identifies potential quality issues and specifies measures taken to address them, ensuring data reliability.
+
+#### 1. Completeness of Data
+   - **Assessment**: A thorough review was conducted to confirm that both `Index_class` and `Topic` columns are fully populated with no missing values.
+   - **Action**: For future updates, any missing values will be addressed through imputation methods, using either industry-standard values or flagging entries for further validation where imputation is unsuitable.
+
+#### 2. Consistency of Classification
+   - **Assessment**: Data was verified for consistency, ensuring each `Topic` is properly classified under the correct `Index_class`. For instance, “Gender Diversity” appears consistently under "Social" and “Greenhouse Gas Emissions” under "Environmental."
+   - **Action**: Automated validation scripts have been developed to flag any misclassifications, ensuring each topic remains aligned with its intended category.
+
+#### 3. Standardization of Terminology
+   - **Assessment**: Initial data review identified inconsistencies in terminology, such as the presence of both full terms and acronyms (e.g., "GHG" for Greenhouse Gas Emissions).
+   - **Action**: Terminology was standardized by expanding acronyms where necessary and removing redundant symbols. This ensures uniformity in data interpretation and accuracy during analysis.
+
+#### 4. Validation of Categorical Entries
+   - **Assessment**: The `Index_class` field was inspected to confirm it only contains the predefined categories "Environmental," "Social," and "Governance."
+   - **Action**: A categorical validation check is in place to prevent incorrect or unexpected values from being added to this field, preserving data integrity.
+
+#### 5. Ongoing Data Quality Controls
+   - **Completeness Checks**: Automated scripts monitor for any missing values in new data entries.
+   - **Consistency Validation**: Regular validation scripts ensure all entries in `Index_class` and `Topic` align with established ESG standards.
+   - **Scheduled Data Audits**: Manual data audits are conducted periodically to capture any potential issues beyond automated checks, maintaining a high standard of data quality.
+
+
+
+
+---
+
+
+
+
+
+
 
 ## Annotation Process
 

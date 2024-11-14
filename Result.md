@@ -77,7 +77,7 @@ The key competitors in the new energy sector include companies involved in energ
 
 ### High-Quality Visualizations and Interpretations
 
-[[File:https://picture.gptkong.com/20241114/172057753fd08d4453b482f21786d9b5e9.jpg|alt=ESG Dashboard|ESG Dashboard]]
+![ESG Dashboard](https://picture.gptkong.com/20241114/172057753fd08d4453b482f21786d9b5e9.jpg)
 
 ### Strong Connections to Business Questions
 

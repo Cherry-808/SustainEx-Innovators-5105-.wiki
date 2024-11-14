@@ -1,9 +1,7 @@
-# Data Collection and Preprocessing
-
 # **Automated ESG Data Extraction and Performance Analysis**
 
 ## Table of Contents
-1. [Project Overview](#project-overview)
+1. [Preprocessing project overview](#Preprocessing project overview)
 2. [Business Understanding](#business-understanding)
 3. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
 4. [Annotation Process](#annotation-process)
@@ -13,13 +11,13 @@
 
 ---
 
-## Project Overview
+## Preprocessing project overview
 
 ### Background
-The increasing emphasis on Environmental, Social, and Governance (ESG) metrics has led to greater demands from investors and regulatory bodies for standardized ESG information. Despite this, ESG data extraction remains labor-intensive due to the non-standardized formats of reports. This project aims to build a scalable, automated system to extract and standardize ESG data from unstructured reports, providing stakeholders with accessible and comparable data insights.
+To build a robust foundation for ESG analysis, data was sourced from a variety of reputable ESG reporting frameworks and industry standards. Key data sources included the CDP (formerly Carbon Disclosure Project) data, Global Reporting Initiative (GRI) standards, and the core ESG indicators recommended by the Singapore Exchange (SGX). Additionally, annual ESG or sustainability reports published directly on company websites provided company-specific data necessary for a comprehensive analysis.
 
 ### Objectives
-Develop an NLP-based system to automatically extract, clean, and analyze ESG data from corporate reports, delivering standardized data formats for cross-company and cross-industry comparisons.
+To prepare the data for natural language processing (NLP) tasks, several preprocessing steps were applied. Text was cleaned and tokenized into sentences, ensuring it was properly formatted for analysis. Key ESG metrics, such as "Gender Diversity" and "Energy Consumption," were manually annotated to create a labeled dataset, supporting the development and testing of ESG-specific models.
 
 ---
 

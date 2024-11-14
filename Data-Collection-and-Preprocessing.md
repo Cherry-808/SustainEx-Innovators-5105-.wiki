@@ -21,7 +21,7 @@ To prepare the data for natural language processing (NLP) tasks, several preproc
 
 ---
 
-## Business Understanding
+## Business Understanding for Data
 
 ### Problem Statement
 The lack of standardization in ESG reports results in inefficient and costly manual extraction processes. This project seeks to create an automated ESG extraction pipeline to improve both the speed and accuracy of data collection.

@@ -50,6 +50,25 @@ To ensure data relevance and coverage, ESG reports were collected from Singapore
 3. **SP Group**: Reports on low-carbon electricity solutions and smart grid projects, emphasizing environmental sustainability.
 4. **YTL PowerSeraya**: Reports covering fuel transformation and waste management practices in the energy sector.
 
+
+
+#### Example of Data Sources 
+
+
+| Company Name             | Industry                | Data Focus                                               | Data Period | Report Link                                                                                          |
+|--------------------------|-------------------------|----------------------------------------------------------|-------------|------------------------------------------------------------------------------------------------------|
+| **Sembcorp Industries**  | Utilities and Energy    | Carbon emissions reduction, water management, renewable energy initiatives | 2023        | [Sembcorp ESG Report](https://sembcorp.com/en/media/media-releases/) |
+| **Keppel Corporation**   | Diversified Holdings    | Investments in renewable energy, workforce diversity, environmental impact | 2023        | [Keppel ESG Report](https://www.kepcorp.com/sustainability/)                                            |
+| **SP Group**             | Utilities (Electricity and Gas) | Low-carbon solutions, smart grid projects                 | 2023        | [SP Group ESG Report](https://www.spgroup.com.sg/about-us/sustainability)                              |
+| **YTL PowerSeraya**      | Energy Generation       | Fuel transformation, waste management                     | 2021-2023   | [YTL PowerSeraya ESG Report](https://ytlpowerseraya.com.sg/wp-content/uploads/YTL-PowerSeraya-Sustainability-Report-2023.pdf) |
+| **Vestas**               | New Energy Industry (Wind) | Renewable energy production focusing on wind power       | 2023        | [Vestas ESG Report](https://www.vestas.com/content/dam/vestas-com/global/en/sustainability/vestas-sustainability-report-2023.pdf) |
+| **Drax Group plc**       | Biomass and Renewable Energy | Renewable biomass energy, carbon capture initiatives     | 2022-2023   | [Drax ESG Report](https://www.drax.com/sustainability/esg-performance/)                               |
+| **TotalEnergies Renewables** | New Energy Industry (Solar) | Solar energy projects, environmental sustainability     | 2020-2022   | [TotalEnergies ESG Report](https://totalenergies.com/system/files/documents/2022-10/totalenergies-sustainability-report-2022.pdf) |
+| **Vena Energy**          | Renewable Energy (Wind, Solar) | Renewable energy production and emissions impact         | 2023        | [Vena Energy ESG Report](https://www.venaenergy.com/nwp/wp-content/uploads/VenaEnergy_Sustainability_Report_2023.pdf) |
+
+
+
+
 #### ESG Standards and Frameworks
 - **SGX Core ESG Indicators**: Ensuring alignment with core indicators required by the Singapore Exchange (SGX).
 - **Global Reporting Initiative (GRI)**: Providing a global standard for ESG topics.

@@ -156,11 +156,6 @@ The Data Quality Assessment outlines the processes for evaluating and maintainin
 ---
 
 
-
-Here's an enhanced and more detailed version of the **Annotation for Model Training** section, with specific descriptions to ensure it meets high-scoring standards on the Wiki rubric.
-
----
-
 ### Annotation for Model Training
 
 #### Annotation Framework

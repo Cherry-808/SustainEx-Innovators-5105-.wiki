@@ -2,7 +2,7 @@
 
 ## Table of Contents
 1. [Preprocessing project overview](#Preprocessing-project-overview)
-2. [Business Understanding](#business-understanding)
+2. [Business Understanding](#Business-Understanding-for-Data)
 3. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
 4. [Annotation Process](#Annotation-for-Model-Training)
 5. [Data Cleaning and SQL Processing](#data-cleaning-and-sql-processing)

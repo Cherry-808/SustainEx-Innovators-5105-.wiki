@@ -1,5 +1,3 @@
-# ESG Performance Evaluation (Subgroup B)
-
 ## Overview
 This section outlines the approach taken to evaluate ESG performance within the new energy sector. By converting ESG report indicators into structured data labels and applying a systematic scoring approach, we assess companies across key dimensions of Environmental (E), Social (S), and Governance (G) performance. The use of weighted metrics, industry benchmarks, and careful handling of data gaps enables a robust, comparable ESG evaluation.
 

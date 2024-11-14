@@ -57,6 +57,15 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
+### [Lessons Learned](Lessons Learned)
+- challenge
+
+---
+
+### [References](References)
+
+---
+
 ### [Technical Documentation](Technical-Documentation)
 - Code Structure: Description of main Python scripts, configuration files, and utility modules.
 - Setup Guide: Step-by-step setup and installation.

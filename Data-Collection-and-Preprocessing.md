@@ -123,28 +123,7 @@ The Data Dictionary below defines each field in the ESG dataset, detailing their
    - `Data_Source`: Corporate Governance Report  
    - `Last_Updated`: 2023-04-20  
 
-4. **Environmental**  
-   - `Topic`: Water Consumption  
-   - `Unit_of_Measure`: Cubic meters  
-   - `Reporting_Frequency`: Annually  
-   - `Data_Source`: Environmental Impact Assessment  
-   - `Last_Updated`: 2023-07-01  
 
-5. **Social**  
-   - `Topic`: Gender Diversity  
-   - `Unit_of_Measure`: Percentage of female employees  
-   - `Reporting_Frequency`: Annually  
-   - `Data_Source`: Company HR Records  
-   - `Last_Updated`: 2023-08-01  
-
-6. **Governance**  
-   - `Topic`: Anti-Corruption Training Completion  
-   - `Unit_of_Measure`: Percentage of employees trained  
-   - `Reporting_Frequency`: Biannually  
-   - `Data_Source`: Internal Training Records  
-   - `Last_Updated`: 2023-03-31  
-
-This Data Dictionary provides clear guidance on each ESG metric, supporting standardized analysis and enabling meaningful insights for stakeholders.
 
 ### 3.3 Data Quality Assessment
 

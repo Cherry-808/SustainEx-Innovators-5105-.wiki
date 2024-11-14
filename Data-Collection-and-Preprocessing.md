@@ -1,13 +1,13 @@
 # **Automated ESG Data Extraction and Performance Analysis**
 
 ## Table of Contents
-1. [Preprocessing project overview](#Preprocessing-project-overview)
-2. [Business Understanding](#business-understanding)
-3. [Data Collection and Preprocessing](#data-collection-and-preprocessing)
-4. [Annotation Process](#Annotation-for-Model-Training)
-5. [Data Cleaning and SQL Processing](#data-cleaning-and-sql-processing)
-6. [Data Storage](#data-storage)
-7. [Future Work](#future-work)
+1. [Preprocessing project overview](#1. Preprocessing-project-overview)
+2. [Business Understanding](#2. business-understanding)
+3. [Data Collection and Preprocessing](#3. data-collection-and-preprocessing)
+4. [Annotation Process](#4. Annotation-for-Model-Training)
+5. [Data Cleaning and SQL Processing](#5. data-cleaning-and-sql-processing)
+6. [Data Storage](#6. data-storage)
+7. [Future Work](#7. future-work)
 
 ---
 

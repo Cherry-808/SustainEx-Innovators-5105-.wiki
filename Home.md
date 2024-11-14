@@ -57,7 +57,7 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [Lessons Learned](Lessons Learned)
+### [Lessons Learned](Lessons-Learned)
 - challenge
 
 ---

@@ -1,3 +1,14 @@
+# Challenges
+
+## Front-End Technical Issues
+1. **File Upload Error**  
+   During the file upload process, a "port occupied" error frequently occurred, disrupting the system's functionality and user workflow.
+
+2. **Visualization Rendering Problems**  
+   While navigating to the final ESG analysis report, the ESG scoring bar chart displayed correctly. However, the interactive dashboard and label scoring charts failed to render on the front-end. This issue was likely caused by compatibility problems with the visualization library or errors in data binding.
+
+---
+
 # Lessons Learned
 
 ## Solving Technical Problems with Adaptability
@@ -15,17 +26,6 @@
 ## The Value of Iterative Problem-Solving
 - **Approach:** Frequent team discussions and iterative testing allowed us to identify root causes of issues and collaboratively develop robust solutions.  
 - **Key Takeaway:** Collaborative problem-solving fosters innovation and resilience, ensuring that the system remains adaptable and responsive to emerging challenges.
-
----
-
-# Challenges
-
-## Front-End Technical Issues
-1. **File Upload Error**  
-   During the file upload process, a "port occupied" error frequently occurred, disrupting the system's functionality and user workflow.
-
-2. **Visualization Rendering Problems**  
-   While navigating to the final ESG analysis report, the ESG scoring bar chart displayed correctly. However, the interactive dashboard and label scoring charts failed to render on the front-end. This issue was likely caused by compatibility problems with the visualization library or errors in data binding.
 
 ---
 

@@ -88,7 +88,6 @@ However, extracting and analyzing ESG information from company reports is often 
 
 ---
 ### [9. Ethical Considerations and Impact](Ethical-Considerations-and-Impact)
-
 - Ethical Considerations: Data Privacy, Fairness, and Resource Impact
 - Social and Economic Impact: Broader Implications
 - Summary: Key Ethical and Impact Insights
@@ -104,8 +103,10 @@ However, extracting and analyzing ESG information from company reports is often 
 ---
 
 ### [11. Project Reflections and Development Insights](Project-Reflections-and-Development-Insights)
-- Challenge
-- Mind Map
+- Challenges: Front-End and Back-End Technical Issues  
+- Lessons Learned: Adaptability and Standardization
+- Recommendations: Centralized ESG Framework and Predictive Analytics
+- Future Work: Real-Time Data, Advanced Detection, and Interactive Tools 
 
 ---
 

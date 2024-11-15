@@ -1,7 +1,7 @@
 
 ## Table of Contents
 1. [Overview](#overview)
-2. [Evaluating ESG Performance](#1.evaluating-esg-performance)
+2. [1. Evaluating ESG Performance](#1-evaluating-esg-performance)
 3. [Formulation of the Scoring System](#formulation-of-the-scoring-system)
 4. [Industry Benchmarking](#industry-benchmarking)
 5. [Handling Missing Data](#handling-missing-data)

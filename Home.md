@@ -9,7 +9,7 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [1. Project Overview](1-.-Project-Overview)
+### [1. Project Overview](Project-Overview)
 - Background: New Energy Industry ESG Reports**  
 - Purpose and Importance of ESG Reporting in the New Energy Sector**  
 - Problem Statement: Challenges in ESG Performance Evaluation**  

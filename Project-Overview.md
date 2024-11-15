@@ -1,3 +1,12 @@
+## Table of Contents
+1. [Background: New Energy Industry ESG Reports](#background-new-energy-industry-esg-reports)
+2. [Purpose and Importance](#purpose-and-importance)
+3. [Problem Statement](#problem-statement)
+4. [Project Objectives](#project-objectives)
+5. [Summary](#summary)
+
+---
+
 ## Background: New Energy Industry ESG Reports
 ESG (Environmental, Social, and Governance) reports in the renewable energy industry focus on sustainability, social responsibility, and strong governance practices. These reports are critical as they highlight key areas such as carbon reduction, clean energy development, and resource management. By assessing these areas, companies can better measure their sustainability performance and demonstrate their commitment to combating climate change. For investors and stakeholders, these reports provide a transparent view of a company’s dedication to sustainable practices and responsible governance.
 

@@ -1,17 +1,17 @@
 # Challenges
 
-## Front-End Technical Issues
-1. **File Upload Error**  
+## 1.Front-End Technical Issues
+- **File Upload Error**  
    During the file upload process, a "port occupied" error frequently occurred, disrupting the system's functionality and user workflow.
 
-2. **Visualization Rendering Problems**  
+- **Visualization Rendering Problems**  
    While navigating to the final ESG analysis report, the ESG scoring bar chart displayed correctly. However, the interactive dashboard and label scoring charts failed to render on the front-end. This issue was likely caused by compatibility problems with the visualization library or errors in data binding.
 
-## Establishing a Reliable ESG Scoring System
-1. **Inconsistent Indicators Across Companies**  
+## 2.Establishing a Reliable ESG Scoring System
+- **Inconsistent Indicators Across Companies**  
    Different companies used varying names and standards for ESG indicators, making it challenging to create a unified scoring system that could be applied consistently across all entities.  
    
-2. **Complexity of Designing a Scalable Scoring Framework**  
+- **Complexity of Designing a Scalable Scoring Framework**  
    The scoring framework required balancing standardization, customization, and reliability to ensure meaningful comparisons while addressing the nuances of each company’s sustainability performance.
 
 

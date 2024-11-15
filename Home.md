@@ -9,10 +9,12 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [1. Project Overview](Project-Overview)
-- Business Context: Importance of ESG data and challenges.
-- Objectives: Data extraction, analysis, and insights.
-- Target Users: Stakeholders like investors, regulators, and companies.
+### [1. Project Overview](1-.-Project-Overview)
+- Background: New Energy Industry ESG Reports**  
+- Purpose and Importance of ESG Reporting in the New Energy Sector**  
+- Problem Statement: Challenges in ESG Performance Evaluation**  
+- Project Objectives: Goals for ESG Analysis and Benchmarking**  
+- Summary: Key Insights and Future Directions**
 
 ---
 
@@ -90,4 +92,5 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ### [13. Appendices](Appendices)
 
----
+
+

@@ -4,7 +4,7 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [1. Home](Home)
+### [Home](Home)
 - As environmental concerns and corporate transparency become increasingly important, Environmental, Social, and Governance (ESG) reporting has emerged as a crucial element for companies, investors, and regulators. ESG data provides insights into a company’s sustainability practices, governance structures, and overall impact on society and the environment. However, extracting and analyzing ESG information from company reports is often a labor-intensive and time-consuming process, especially given the unstructured nature of these reports and the lack of standardization across industries.
 
 ---
@@ -58,15 +58,26 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 ---
 
 ### [9. Lessons Learned](Lessons-Learned)
-- challenge
+- Challenge
+- Mind Map
 
 ---
+
+### [9. Ethical Considerations and Impact](Ethical-Considerations-and-Impact)
+
+------
+
+### [11. Technical Documentation](Technical-Documentation)
+- Code Structure: Description of main Python scripts, configuration files, and utility modules.
+- Setup Guide: Step-by-step setup and installation.
+- Dependency Management: Usage of `require
+
+------
 
 ### [10. References](References)
 
 ---
 
-### [10. Technical Documentation](Technical-Documentation)
-- Code Structure: Description of main Python scripts, configuration files, and utility modules.
-- Setup Guide: Step-by-step setup and installation.
-- Dependency Management: Usage of `require
+### [12. Appendices](Appendices)
+
+---

@@ -33,9 +33,12 @@ However, extracting and analyzing ESG information from company reports is often 
 
 
 ### [3. Algorithm Development (Subgroup A)](Algorithm-Development-Subgroup-A)
-- NLP Techniques: Techniques like named entity recognition, topic modeling, and sentiment analysis.
-- Pipeline Overview: Multi-stage pipeline for ESG data extraction.
-- Validation Methods: Techniques for accuracy verification and feedback.
+- Backend Overview: System Architecture and Functionality
+- Data Collection and Preprocessing: Gathering and Cleaning ESG Data
+- Tools and Libraries Used: Key Technologies Supporting the Model
+- Algorithm and Model Development: Design and Implementation of ESG Scoring
+- File Structure: Organization of Project Files and Codebase
+- Configuration Details: Setup and Customization for Model Deployment
 
 ---
 

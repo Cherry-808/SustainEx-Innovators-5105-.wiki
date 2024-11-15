@@ -1,3 +1,7 @@
+# Data 
+Link:https://github.com/Cherry-808/SustainEx-Innovators-5105-/blob/main/A_Group/5_reports_data.csv
+
+
 # Technical Details of Key Components
 
 This section provides a comprehensive and detailed explanation of the key technical components and processes implemented in the system. It includes algorithms, preprocessing steps, machine learning models, optimization techniques, and evaluation metrics, ensuring a complete understanding for technical users.

@@ -40,6 +40,6 @@
 
 # Mind Map
 ##In order to make the steps of the subgroups clearer, each subgroup created its own mind map.ദ്ദി⌯>ᴗo)✧
-![](https://i.afbcs.cn/JB7kJt)
+![](file:///Users/k/Desktop/ESG思维导图.jpg)
 
 ---

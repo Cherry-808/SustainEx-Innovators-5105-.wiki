@@ -41,7 +41,10 @@
 # Mind Map
 ## In order to make the steps of the subgroups clearer, each subgroup created its own mind map.ദ്ദി⌯>ᴗo)✧
 ![](https://picture.gptkong.com/20241115/1733c1fddc8eee476a9db409864c556735.jpg)
-<iframe src="https://picture.gptkong.com/20241115/1736a047f05f0946349da84020adeb737e.png" style="width: 100%; height: 800px; border: none;"></iframe>
+<div style="max-height: 800px; overflow-y: scroll;">
+    <img src="https://picture.gptkong.com/20241115/1736a047f05f0946349da84020adeb737e.png" alt="长图" />
+</div>
+
 
 
 

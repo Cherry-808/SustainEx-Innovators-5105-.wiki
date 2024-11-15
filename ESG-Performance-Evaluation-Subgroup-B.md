@@ -59,19 +59,3 @@ By excluding incomplete data, we ensure that the final ESG scores and comparison
 
 ## Summary
 The ESG performance evaluation framework developed for this project provides a structured, industry-specific approach to assessing renewable energy companies. Through tailored weightings, standardized metrics, and careful data handling, this evaluation method aims to generate insightful, comparable ESG scores that support data-driven decision-making and sustainability benchmarking in the new energy sector.
-
----
-
-### Future Work
-
-#### 1. Incorporate Real-Time Data for Dynamic Benchmarking
-To enhance the timeliness and accuracy of ESG assessments, future development can incorporate real-time data sources, such as satellite imagery for environmental indicators or employee sentiment analysis from social media. This dynamic data can adjust benchmarks in real time, reflecting current changes more effectively.
-
-#### 2. Address and Integrate Missing Data More Effectively
-Future efforts can focus on developing advanced data imputation techniques to handle missing data comprehensively, making the analysis more complete. Machine learning-driven imputation or statistical interpolation methods can be explored to predict missing values based on similar companies or industry averages.
-
-#### 3. Implement Advanced Greenwashing Detection Techniques
-With growing concerns around greenwashing, future enhancements could introduce advanced detection methods, such as deep semantic analysis and cross-referencing with third-party data, to identify inconsistencies or misleading ESG claims. This will strengthen the credibility and reliability of extracted ESG data.
-
-#### 4. Establish Continuous Improvement through Stakeholder Feedback
-Regularly collecting feedback from industry stakeholders (e.g., investors, corporate executives, and regulators) will support continuous optimization of metrics, benchmarks, and scoring models. A feedback loop will ensure the system remains relevant, effective, and aligned with evolving ESG standards and industry expectations.

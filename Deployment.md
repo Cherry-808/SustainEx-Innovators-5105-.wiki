@@ -1,4 +1,4 @@
-### 8. Deployment
+### Deployment
 
 #### **API Documentation**
 

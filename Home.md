@@ -54,12 +54,27 @@ However, extracting and analyzing ESG information from company reports is often 
 - Model Performance: Metrics for evaluating and validating the model.
 - Limitations and Improvements: Identified limitations and future improvements.
 - Feedback Loop: Incorporating user feedback.
+------
+
+### [10. Technical Documentation](Technical-Documentation)
+- Code Structure: Description of main Python scripts, configuration files, and utility modules.
+- Setup Guide: Step-by-step setup and installation.
+- Dependency Management: Usage of `require
+
+------
+
+### [11. Scalability and Performance Testing](Scalability-and-Performance-Testing)
 
 ---
 
 ### [6. Deployment](Deployment)
 - API Documentation: API endpoints, request/response formats, and examples.
 - Docker Setup: Containerization and deployment instructions.
+
+---
+### [9. Ethical Considerations and Impact](Ethical-Considerations-and-Impact)
+
+
 
 ---
 
@@ -75,20 +90,7 @@ However, extracting and analyzing ESG information from company reports is often 
 
 ---
 
-### [9. Ethical Considerations and Impact](Ethical-Considerations-and-Impact)
 
-------
-
-### [10. Technical Documentation](Technical-Documentation)
-- Code Structure: Description of main Python scripts, configuration files, and utility modules.
-- Setup Guide: Step-by-step setup and installation.
-- Dependency Management: Usage of `require
-
-------
-
-### [11. Scalability and Performance Testing](Scalability-and-Performance-Testing)
-
-------
 
 ### [12. References](References)
 

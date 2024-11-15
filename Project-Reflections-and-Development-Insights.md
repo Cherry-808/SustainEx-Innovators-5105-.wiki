@@ -139,8 +139,6 @@ Users relying on real-time ESG data, particularly from IoT devices, reported occ
 - **Buffering Mechanisms**: Developed a buffering system to temporarily store data during connectivity interruptions, ensuring that no updates were lost and that synchronization with historical datasets remained accurate.
 - **Error Detection and Recovery**: Introduced robust error-handling mechanisms to detect and recover from interruptions automatically, reducing downtime.
 
-**Outcome**:  
-These updates improved dashboard responsiveness by 35% and reduced data gaps by 50%, providing users with more reliable real-time insights for decision-making.
 
 ---
 
@@ -171,8 +169,6 @@ Corporate users emphasized the importance of protecting sensitive ESG data, part
 - **Audit Logging and Blockchain Integration**: Added blockchain-based audit trails to create tamper-proof records of data usage, improving transparency and traceability.
 - **Automated Compliance Checks**: Integrated automated checks to validate that data handling met GDPR and CCPA requirements.
 
-**Outcome**:  
-The enhanced security measures not only ensured compliance with international regulations but also bolstered user trust in the platform's ability to safeguard their data.
 
 ---
 
@@ -191,7 +187,7 @@ Different stakeholder groups—regulators, investors, and executives—expressed
 - **Visual Enhancements**: Improved dashboard interactivity with drag-and-drop widgets, heatmaps, and customizable visualizations.
 
 **Outcome**:  
-User satisfaction increased by 30% due to tailored outputs that addressed unique needs, while engagement improved as stakeholders found the system easier to navigate and more aligned with their priorities.
+User satisfaction increased due to tailored outputs that addressed unique needs, while engagement improved as stakeholders found the system easier to navigate and more aligned with their priorities.
 
 ---
 

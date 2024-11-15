@@ -39,10 +39,10 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 ---
 
 ### [4. ESG Performance Evaluation (Subgroup B)](ESG-Performance-Evaluation-Subgroup-B)
-- Scoring System: Methodology aligned with SGX metrics.
-- Industry Benchmarks: Benchmark development for fair comparisons.
-- Data Imputation: Handling missing data.
-- Analysis Insights: Trends, patterns, and correlations with financial metrics.
+- Evaluating ESG Performance: Converting Indicators into Structured Data
+- Formulation of the Scoring System: Aligned with SGX Standards and Industry Weightings
+- Industry Benchmarking: Ensuring Consistent Comparisons and Emphasizing Environmental Impact
+- Handling Missing Data: Approach and Rationale for Data Integrity
 
 ---
 

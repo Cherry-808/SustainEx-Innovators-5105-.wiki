@@ -64,9 +64,10 @@ However, extracting and analyzing ESG information from company reports is often 
 ------
 
 ### [6. Technical Documentation](Technical-Documentation)
-- Code Structure: Description of main Python scripts, configuration files, and utility modules.
-- Setup Guide: Step-by-step setup and installation.
-- Dependency Management: Usage of `require
+- Technical Implementation: Repository Structure and Setup
+- Documentation Overview: Key Components and Instructions
+- Setup Instructions: Step-by-Step Guide
+- Using Docker: Containerized Deployment
 
 ------
 

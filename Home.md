@@ -5,7 +5,8 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 ---
 
 ### [Home](Home)
-- As environmental concerns and corporate transparency become increasingly important, Environmental, Social, and Governance (ESG) reporting has emerged as a crucial element for companies, investors, and regulators. ESG data provides insights into a company’s sustainability practices, governance structures, and overall impact on society and the environment. However, extracting and analyzing ESG information from company reports is often a labor-intensive and time-consuming process, especially given the unstructured nature of these reports and the lack of standardization across industries.
+As environmental concerns and corporate transparency become increasingly important, Environmental, Social, and Governance (ESG) reporting has emerged as a crucial element for companies, investors, and regulators. ESG data provides insights into a company’s sustainability practices, governance structures, and overall impact on society and the environment. 
+However, extracting and analyzing ESG information from company reports is often a labor-intensive and time-consuming process, especially given the unstructured nature of these reports and the lack of standardization across industries.
 
 ---
 

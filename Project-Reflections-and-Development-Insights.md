@@ -1,3 +1,13 @@
+## Table of Contents
+1. [Challenges](#challenges)
+2. [Back-End Technical Issues](#back-end-technical-issues)
+3. [Lessons Learned](#lessons-learned)
+4. [User Feedback and Iteration](#user-feedback-and-iteration)
+5. [Detailed and Prioritized Recommendations with Implementation Roadmap](#detailed-and-prioritized-recommendations-with-implementation-roadmap)
+6. [Mind Map](#mind-map)
+
+---
+
 # Challenges
 
 ## 1.Front-End Technical Issues

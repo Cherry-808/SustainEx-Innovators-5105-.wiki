@@ -21,12 +21,12 @@ However, extracting and analyzing ESG information from company reports is often 
 
 ### [2. Data Collection and Preprocessing](Data-Collection-and-Preprocessing)
 
-- Overview**: Introduction to the purpose and importance of collecting and preparing data for analysis.
-- Tools and Libraries**: Overview of Python, Pandas, NumPy, scikit-learn, BeautifulSoup, and SQL for data handling and processing.
-- Data Collection**: Data was gathered from public databases, APIs, and manual entry to ensure a comprehensive dataset.
-- Data Preprocessing**: Key steps include data cleaning (handling missing values and outliers), data transformation (scaling and encoding), feature engineering (creating new variables and reducing dimensionality), and data integration.
-- Data Validation**: Ensures data accuracy and integrity after preprocessing.
-- Summary**: Final review of the data’s readiness for analysis.
+- Overview: Introduction to the purpose and importance of collecting and preparing data for analysis.
+- Tools and Libraries: Overview of Python, Pandas, NumPy, scikit-learn, BeautifulSoup, and SQL for data handling and processing.
+- Data Collection: Data was gathered from public databases, APIs, and manual entry to ensure a comprehensive dataset.
+- Data Preprocessing: Key steps include data cleaning (handling missing values and outliers), data transformation (scaling and encoding), feature engineering (creating new variables and reducing dimensionality), and data integration.
+- Data Validation: Ensures data accuracy and integrity after preprocessing.
+- Summary: Final review of the data’s readiness for analysis.
 
 ---
 

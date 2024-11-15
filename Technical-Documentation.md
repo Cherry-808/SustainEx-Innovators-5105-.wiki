@@ -39,7 +39,7 @@ The project repository is organized to streamline ESG data extraction, analysis,
      - `ESGReportGenerator`: A class within `app.py` that standardizes, categorizes, and scores extracted data to create detailed ESG summaries.
      - **Charting and Visualization**: Implements plotting functions (e.g., bar charts and gauge visualizations) to present ESG data interactively in the generated dashboards.
 
-#### ** Setup Instructions**
+#### Setup Instructions
 
 This section provides a step-by-step guide to set up the project on a local environment.
 
@@ -84,7 +84,7 @@ This section provides a step-by-step guide to set up the project on a local envi
    - **ESG Dashboard**: Available via `GET /api/dashboard`.
    - **Individual Reports**: Download tailored HTML reports for different stakeholder groups through specific routes (e.g., `/report/investor`).
 
-#### **8.3 Dependency Management**
+#### ** Dependency Management**
 
 For ease of setup and reproducibility, all necessary dependencies are included in `requirements.txt`. To ensure a clean and isolated environment, consider using a virtual environment.
 

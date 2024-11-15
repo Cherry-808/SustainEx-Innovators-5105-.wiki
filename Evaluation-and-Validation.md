@@ -2,7 +2,7 @@
 
 The evaluation and validation process of the backend scoring model is designed to measure and optimize its performance in classifying and extracting ESG data accurately. This section outlines the key metrics, validation techniques, and error analysis strategies used to ensure the model’s effectiveness.
 
-#### 6.1 Model Evaluation Metrics
+#### Model Evaluation Metrics
 
 1. **Accuracy**
    - **Definition**: Accuracy measures the proportion of correctly classified instances out of the total instances.
@@ -83,7 +83,7 @@ The evaluation and validation process of the backend scoring model is designed t
 
 ---
 
-#### 6.2 Validation Techniques
+#### Validation Techniques
 
 To confirm the model’s generalizability, the following validation methods were applied:
 
@@ -117,7 +117,7 @@ To confirm the model’s generalizability, the following validation methods were
    - **Manual Review of NER Output**: Sample NER outputs were manually reviewed to confirm entity recognition accuracy, especially for numerical values associated with metrics (e.g., tons of CO₂).
    - **Outcome**: Error analysis led to adjustments, such as synonym handling and additional training data for overlapping terms, reducing misclassification.
 
-#### 6.3 Final Model Evaluation Summary
+#### Final Model Evaluation Summary
 
 The model evaluation and validation demonstrate high reliability in ESG data extraction and classification. Key findings include:
 

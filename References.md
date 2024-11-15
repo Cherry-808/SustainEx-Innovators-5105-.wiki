@@ -61,10 +61,24 @@ Vena Energy. (2023). *Sustainability report 2023*. Retrieved from [https://www.v
 20. **Vestas**  
 Vestas. (2023). *Sustainability report 2023*. Retrieved from [https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2023/2023-annual-report/Sustainability%20Report%202023.pdf.coredownload.inline.pdf](https://www.vestas.com/content/dam/vestas-com/global/en/investor/reports-and-presentations/financial/2023/2023-annual-report/Sustainability%20Report%202023.pdf.coredownload.inline.pdf)
 
-21. **Vestas Asia Pacific Wind Technology**  
+21. **OpenAI API**  
+   OpenAI. (n.d.). *OpenAI Python Client Library* [GitHub repository]. GitHub. Retrieved November 15, 2024, from https://github.com/openai/openai-python.git
+
+22. **Claude API**  
+   Anthropic. (n.d.). *Claude API documentation*. Retrieved November 15, 2024, from https://www.anthropic.com/index/claude-api
+
+23. **Vestas Asia Pacific Wind Technology**  
 Vestas. (n.d.). *Sustainability reports and ratings*. Retrieved from [https://www.vestas.com/en/sustainability/reports-and-ratings](https://www.vestas.com/en/sustainability/reports-and-ratings)
 
-22. **YTL PowerSeraya**  
+24. **YTL PowerSeraya**  
 YTL PowerSeraya. (2023). *Annual report 2023*. Retrieved from [https://ytlpowerseraya.com.sg/wp-content/uploads/2024/07/YTL_AR2023_240726_FA.pdf](https://ytlpowerseraya.com.sg/wp-content/uploads/2024/07/YTL_AR2023_240726_FA.pdf)
 
----
+
+25. **NLP-ESG-reporting**  
+   tlf-cmd. (n.d.). *NLP-ESG-reporting* [GitHub repository]. GitHub. Retrieved November 15, 2024, from https://github.com/tlf-cmd/NLP-ESG-reporting.git
+
+26. **BT4222_Group21**  
+   tlf-cmd. (n.d.). *BT4222_Group21* [GitHub repository]. GitHub. Retrieved November 15, 2024, from https://github.com/tlf-cmd/BT4222_Group21.git
+
+27. **openai-python**  
+   OpenAI. (n.d.). *openai-python* [GitHub repository]. GitHub. Retrieved November 15, 2024, from https://github.com/openai/openai-python.git

@@ -3,7 +3,7 @@
 
 ---
 
-#### ** Repository Structure**
+#### Repository Structure
 
 The project repository is organized to streamline ESG data extraction, analysis, and report generation, incorporating multiple APIs and handling complex data processing workflows.
 

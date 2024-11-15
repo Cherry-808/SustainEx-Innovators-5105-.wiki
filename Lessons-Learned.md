@@ -35,3 +35,11 @@
    
 2. **Complexity of Designing a Scalable Scoring Framework**  
    The scoring framework required balancing standardization, customization, and reliability to ensure meaningful comparisons while addressing the nuances of each company’s sustainability performance.
+
+---
+
+# Mind Map
+##In order to make the steps of the subgroups clearer, each subgroup created its own mind map.ദ്ദി⌯>ᴗo)✧
+![](https://i.afbcs.cn/JB7kJt)
+
+---

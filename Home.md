@@ -9,14 +9,14 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [2. Project Overview](Project-Overview)
+### [1. Project Overview](Project-Overview)
 - Business Context: Importance of ESG data and challenges.
 - Objectives: Data extraction, analysis, and insights.
 - Target Users: Stakeholders like investors, regulators, and companies.
 
 ---
 
-### [3. Data Collection and Preprocessing](Data-Collection-and-Preprocessing)
+### [2. Data Collection and Preprocessing](Data-Collection-and-Preprocessing)
 
 1. **Overview**: Introduction to the purpose and importance of collecting and preparing data for analysis.
 2. **Tools and Libraries**: Overview of Python, Pandas, NumPy, scikit-learn, BeautifulSoup, and SQL for data handling and processing.
@@ -29,14 +29,14 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 
 
-### [4. Algorithm Development (Subgroup A)](Algorithm-Development-Subgroup-A)
+### [3. Algorithm Development (Subgroup A)](Algorithm-Development-Subgroup-A)
 - NLP Techniques: Techniques like named entity recognition, topic modeling, and sentiment analysis.
 - Pipeline Overview: Multi-stage pipeline for ESG data extraction.
 - Validation Methods: Techniques for accuracy verification and feedback.
 
 ---
 
-### [5. ESG Performance Evaluation (Subgroup B)](ESG-Performance-Evaluation-Subgroup-B)
+### [4. ESG Performance Evaluation (Subgroup B)](ESG-Performance-Evaluation-Subgroup-B)
 - Scoring System: Methodology aligned with SGX metrics.
 - Industry Benchmarks: Benchmark development for fair comparisons.
 - Data Imputation: Handling missing data.
@@ -44,26 +44,26 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-### [6. Evaluation and Validation](Evaluation-and-Validation)
+### [5. Evaluation and Validation](Evaluation-and-Validation)
 - Model Performance: Metrics for evaluating and validating the model.
 - Limitations and Improvements: Identified limitations and future improvements.
 - Feedback Loop: Incorporating user feedback.
 
 ---
 
-### [7. Deployment](Deployment)
+### [6. Deployment](Deployment)
 - API Documentation: API endpoints, request/response formats, and examples.
 - Docker Setup: Containerization and deployment instructions.
 
 ---
 
-### [8. Result](Result)
+### [7. Result](Result)
 - Industry analysis
 - Analytical Findings
 
 ---
 
-### [9. Project Reflections and Development Insights](Project-Reflections-and-Development-Insights)
+### [8. Project Reflections and Development Insights](Project-Reflections-and-Development-Insights)
 - Challenge
 - Mind Map
 
@@ -73,21 +73,21 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ------
 
-### [11. Technical Documentation](Technical-Documentation)
+### [10. Technical Documentation](Technical-Documentation)
 - Code Structure: Description of main Python scripts, configuration files, and utility modules.
 - Setup Guide: Step-by-step setup and installation.
 - Dependency Management: Usage of `require
 
 ------
 
-### [Scalability and Performance Testing](Scalability-and-Performance-Testing)
+### [11. Scalability and Performance Testing](Scalability-and-Performance-Testing)
 
 ------
 
-### [10. References](References)
+### [12. References](References)
 
 ---
 
-### [12. Appendices](Appendices)
+### [13. Appendices](Appendices)
 
 ---

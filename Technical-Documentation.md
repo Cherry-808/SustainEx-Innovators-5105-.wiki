@@ -3,7 +3,7 @@
 
 ---
 
-#### **8.1 Repository Structure**
+#### ** Repository Structure**
 
 The project repository is organized to streamline ESG data extraction, analysis, and report generation, incorporating multiple APIs and handling complex data processing workflows.
 
@@ -39,7 +39,7 @@ The project repository is organized to streamline ESG data extraction, analysis,
      - `ESGReportGenerator`: A class within `app.py` that standardizes, categorizes, and scores extracted data to create detailed ESG summaries.
      - **Charting and Visualization**: Implements plotting functions (e.g., bar charts and gauge visualizations) to present ESG data interactively in the generated dashboards.
 
-#### **8.2 Setup Instructions**
+#### ** Setup Instructions**
 
 This section provides a step-by-step guide to set up the project on a local environment.
 

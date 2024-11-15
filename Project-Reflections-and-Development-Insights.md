@@ -7,6 +7,13 @@
 2. **Visualization Rendering Problems**  
    While navigating to the final ESG analysis report, the ESG scoring bar chart displayed correctly. However, the interactive dashboard and label scoring charts failed to render on the front-end. This issue was likely caused by compatibility problems with the visualization library or errors in data binding.
 
+## Establishing a Reliable ESG Scoring System
+1. **Inconsistent Indicators Across Companies**  
+   Different companies used varying names and standards for ESG indicators, making it challenging to create a unified scoring system that could be applied consistently across all entities.  
+   
+2. **Complexity of Designing a Scalable Scoring Framework**  
+   The scoring framework required balancing standardization, customization, and reliability to ensure meaningful comparisons while addressing the nuances of each company’s sustainability performance.
+
 ---
 
 # Lessons Learned
@@ -26,15 +33,6 @@
 ## The Value of Iterative Problem-Solving
 - **Approach:** Frequent team discussions and iterative testing allowed us to identify root causes of issues and collaboratively develop robust solutions.  
 - **Key Takeaway:** Collaborative problem-solving fosters innovation and resilience, ensuring that the system remains adaptable and responsive to emerging challenges.
-
----
-
-## Establishing a Reliable ESG Scoring System
-1. **Inconsistent Indicators Across Companies**  
-   Different companies used varying names and standards for ESG indicators, making it challenging to create a unified scoring system that could be applied consistently across all entities.  
-   
-2. **Complexity of Designing a Scalable Scoring Framework**  
-   The scoring framework required balancing standardization, customization, and reliability to ensure meaningful comparisons while addressing the nuances of each company’s sustainability performance.
 
 ---
 

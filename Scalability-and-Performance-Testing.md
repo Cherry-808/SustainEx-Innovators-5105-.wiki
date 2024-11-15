@@ -5,7 +5,7 @@ This section presents a detailed account of specific performance testing methodo
 ---
 
 ## Table of Contents
-1. [Stress Testing](#1-.-Stress-Testing)
+1. [Stress Testing](#Stress-Testing)
 2. [Latency Testing](#2-.-Latency-Testing)
 3. [Asynchronous Processing](#3-.-Asynchronous-Processing)
 4. [Key Insights and Recommendations](#Key-insights-and-recommendations)

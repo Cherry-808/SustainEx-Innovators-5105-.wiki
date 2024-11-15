@@ -96,8 +96,10 @@ However, extracting and analyzing ESG information from company reports is often 
 ---
 
 ### [10. Result](Result)
-- Industry analysis
-- Analytical Findings
+- Industry Analysis and Competitor Landscape: Key Insights
+- Analytical Findings: Comprehensive Evaluation
+- Competitor Comparison: Value Proposition Highlights
+- Further Recommendations: Adaptive Strategies
 
 ---
 

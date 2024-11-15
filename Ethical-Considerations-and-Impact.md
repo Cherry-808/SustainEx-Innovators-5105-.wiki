@@ -1,3 +1,11 @@
+## Table of Contents
+1. [Ethical Considerations and Impact Analysis](#ethical-considerations-and-impact-analysis)
+2. [Ethical Considerations](#ethical-considerations)
+3. [Social and Economic Impact](#social-and-economic-impact)
+4. [Summary](#summary)
+
+---
+
 # Ethical Considerations and Impact Analysis
 
 The **Automated ESG Data Extraction and Performance Analysis** project is committed to advancing ESG data practices responsibly, addressing complex ethical issues, and delivering substantial social and economic benefits. This section provides a structured analysis of key ethical considerations, strategies for addressing them, and the broader impact of the project on sustainable business practices.

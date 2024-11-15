@@ -19,7 +19,7 @@
 
 ---
 
-## Front-End Technical Issues
+## Back-End Technical Issues
 ## **1. Data Diversity and Complexity**
 
 **Description**: ESG data originates from heterogeneous sources, including PDFs, IoT devices, and external databases, each with varying structures, formats, and quality.

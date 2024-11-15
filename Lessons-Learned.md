@@ -39,6 +39,6 @@
 ---
 
 # Mind Map
-##In order to make the steps of the subgroups clearer, each subgroup created its own mind map.ദ്ദി⌯>ᴗo)✧
-![](https://freeimage.host/i/2AluRwv)
+## In order to make the steps of the subgroups clearer, each subgroup created its own mind map.ദ്ദി⌯>ᴗo)✧
+
 ---

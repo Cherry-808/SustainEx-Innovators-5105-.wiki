@@ -14,6 +14,65 @@
 2. **Complexity of Designing a Scalable Scoring Framework**  
    The scoring framework required balancing standardization, customization, and reliability to ensure meaningful comparisons while addressing the nuances of each company’s sustainability performance.
 
+
+
+
+---
+
+## Front-End Technical Issues
+## **1. Data Diversity and Complexity**
+
+**Description**: ESG data originates from heterogeneous sources, including PDFs, IoT devices, and external databases, each with varying structures, formats, and quality.
+
+- **Unstructured Formats**: Processing unstructured data (e.g., PDF reports) requires extensive natural language processing and text extraction capabilities.
+- **Inconsistencies in Reporting**: Variations in terminology, units, and formats across industries hinder standardization.
+- **Dynamic Inputs**: Real-time data from IoT devices must synchronize with static historical data without creating inconsistencies.
+
+---
+
+## **2. Scalability and Performance**
+
+**Description**: Handling vast ESG data volumes and resource-intensive ML models necessitates a scalable and high-performing backend.
+
+- **High Data Volume**: Large enterprises generate terabytes of ESG data annually, challenging storage and processing.
+- **Computational Overhead**: Machine learning models (e.g., BERT, T5) require significant computational power, affecting performance during large-scale analysis.
+- **Dynamic Workloads**: The backend must handle fluctuating data loads, particularly when real-time processing is involved.
+
+---
+
+## **3. Data Security and Compliance**
+
+**Description**: ESG data often includes sensitive corporate information, requiring strict adherence to global data protection standards like GDPR and CCPA.
+
+- **Privacy Concerns**: Mishandling sensitive ESG data risks confidentiality breaches and reputational damage.
+- **Regulatory Challenges**: Ensuring compliance across multiple jurisdictions complicates data storage and sharing protocols.
+- **Audit and Traceability**: Maintaining clear audit trails for data handling processes is critical for regulatory and stakeholder trust.
+
+---
+
+## **4. Real-Time Data Integration**
+
+**Description**: The integration of live IoT data with historical ESG datasets introduces technical challenges in synchronization, processing, and reliability.
+
+- **Latency Issues**: Real-time data processing must avoid delays to maintain system responsiveness.
+- **Connectivity Reliance**: IoT devices are prone to connectivity issues, leading to data gaps.
+- **Data Aggregation**: Merging real-time data streams with static datasets without duplication or inconsistencies is complex.
+
+
+---
+
+## **5. Frontend-Backend Integration**
+
+**Description**: Establishing seamless communication between backend systems and the frontend poses unique technical and functional challenges.
+
+- **Data Consistency**: The backend processes diverse data formats that must be converted into user-friendly, consistent outputs (e.g., JSON) for frontend use.
+- **API Responsiveness**: High latency or poor performance in backend APIs can disrupt frontend interactivity, particularly during real-time updates.
+- **Security Across Layers**: Securing sensitive data as it flows between backend APIs and frontend systems is critical to prevent vulnerabilities.
+- **WebSocket and RESTful Integration**: Supporting both WebSocket-based real-time updates and RESTful API calls for dynamic dashboards increases architectural complexity.
+- **Version Compatibility**: Changes in frontend or backend systems can lead to mismatches, causing feature disruptions or degraded user experience.
+
+
+
 ---
 
 # Lessons Learned

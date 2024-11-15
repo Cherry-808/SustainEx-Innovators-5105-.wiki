@@ -27,9 +27,7 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 
 ---
 
-This format is direct and easy to follow, making it well-suited for a wiki’s navigation.
 
----
 
 ### [4. Algorithm Development (Subgroup A)](Algorithm-Development-Subgroup-A)
 - NLP Techniques: Techniques like named entity recognition, topic modeling, and sentiment analysis.

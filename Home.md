@@ -43,10 +43,11 @@ However, extracting and analyzing ESG information from company reports is often 
 ---
 
 ### [4. ESG Performance Evaluation (Subgroup B)](ESG-Performance-Evaluation-Subgroup-B)
-- Evaluating ESG Performance: Converting Indicators into Structured Data
-- Formulation of the Scoring System: Aligned with SGX Standards and Industry Weightings
-- Industry Benchmarking: Ensuring Consistent Comparisons and Emphasizing Environmental Impact
-- Handling Missing Data: Approach and Rationale for Data Integrity
+- Overview: Approach to ESG Evaluation
+- Evaluating ESG Performance: Key Assessment Criteria
+- Scoring System Formulation: SGX Standards and Industry Metrics
+- Industry Benchmarking: Standardization and Environmental Focus
+- Handling Missing Data: Approach and Rationale
 
 ---
 

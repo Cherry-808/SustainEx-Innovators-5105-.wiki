@@ -65,7 +65,6 @@ To further enhance the ESG data extraction and analysis framework, future work w
 
 #### 1. Incorporate Real-Time Data for Dynamic Benchmarking  
 To provide timely and accurate ESG assessments, future iterations of the framework will integrate real-time data sources. For environmental indicators, satellite imagery from platforms such as Google Earth Engine or NASA’s Earth Observing System can be used to monitor changes in deforestation, carbon emissions, and urban sprawl. Machine learning models, such as convolutional neural networks (CNNs), will analyze this data for trends and anomalies.
-
 For social and governance metrics, sentiment analysis can be applied to employee reviews from platforms like Glassdoor or LinkedIn, as well as public opinion on social media. Natural language processing (NLP) techniques, such as transformer-based models like BERT, will be employed to classify and quantify sentiment, offering real-time insights into corporate governance and stakeholder perceptions. By incorporating these data streams, the framework can adjust benchmarks dynamically, reflecting current conditions and developments.
 
 
@@ -128,8 +127,8 @@ Predictive capabilities are essential for transforming ESG data into actionable 
    - Piloting the dashboard with end-users to gather feedback and refine its functionality.  
 
 ---
-These targeted enhancements will elevate the ESG framework into a forward-looking and practical tool that addresses the complexities of sustainability reporting and decision-making. By combining innovative technology with meaningful stakeholder collaboration, the framework will empower organizations to achieve measurable and impactful sustainability outcomes.To ensure the framework's adaptability and practical impact, we prioritize the following three areas of development. These areas balance technical feasibility with high potential benefits for improving ESG data analysis.
 
+These targeted enhancements will elevate the ESG framework into a forward-looking and practical tool that addresses the complexities of sustainability reporting and decision-making. By combining innovative technology with meaningful stakeholder collaboration, the framework will empower organizations to achieve measurable and impactful sustainability outcomes.To ensure the framework's adaptability and practical impact, we prioritize the following three areas of development. These areas balance technical feasibility with high potential benefits for improving ESG data analysis.
 By addressing these targeted areas, the framework will evolve into a comprehensive, adaptive tool capable of meeting the complex demands of ESG analysis. To ensure the ESG data extraction and analysis framework evolves effectively, future enhancements will focus on specific, actionable areas. These improvements are designed to address current limitations while anticipating future challenges in sustainability analysis. These enhancements will ensure its relevance in a rapidly changing global landscape, empowering organizations to lead in sustainability with actionable and measurable insights.
 
 

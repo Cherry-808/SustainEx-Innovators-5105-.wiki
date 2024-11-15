@@ -81,8 +81,10 @@ However, extracting and analyzing ESG information from company reports is often 
 ---
 
 ### [8. Deployment](Deployment)
-- API Documentation: API endpoints, request/response formats, and examples.
-- Docker Setup: Containerization and deployment instructions.
+- Deployment: Overview of Implementation
+- API Documentation: ChatGPT and Claude Integration
+- Docker Setup: Containerized Environment
+- Summary: Key Deployment Highlights
 
 ---
 ### [9. Ethical Considerations and Impact](Ethical-Considerations-and-Impact)

@@ -1,3 +1,15 @@
+## Table of Contents
+1. [Evaluation and Validation](#evaluation-and-validation)
+2. [Validation Techniques](#validation-techniques)
+3. [Model Selection and Justification](#model-selection-and-justification)
+4. [Final Choice: Why BERT?](#final-choice-why-bert)
+5. [Implementation of BERT for ESG Classification](#implementation-of-bert-for-esg-classification)
+6. [Advanced Modeling Techniques](#advanced-modeling-techniques)
+7. [Overview of Advanced Techniques](#overview-of-advanced-techniques)
+8. [Key Insights](#key-insights)
+
+---
+
 ### Evaluation and Validation
 
 The evaluation and validation process of the backend scoring model is designed to measure and optimize its performance in classifying and extracting ESG data accurately. This section outlines the key metrics, validation techniques, and error analysis strategies used to ensure the model’s effectiveness.

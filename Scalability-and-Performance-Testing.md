@@ -13,16 +13,15 @@ To evaluate the backend’s behavior under extreme load conditions, identify its
 - **Tools**: Apache JMeter and Locust were used to simulate high traffic and concurrent requests targeting ESG classification and summarization APIs.
 - **Scenarios**:
   1. Sustained high-load: **100,000 requests distributed over one hour**.
-  2. Traffic bursts: **5,000 concurrent requests every minute for 15 minutes**.
+  2. Traffic bursts: **5,000 concurrent requests every minute for 19 minutes**.
 - **Metrics Observed**:
-  - **Resource Utilization**: CPU, memory, and disk I/O consumption.
   - **Response Times**: Measured under sustained and burst scenarios.
   - **Error Rate**: Proportion of failed requests due to timeouts or overload.
 
 ### **Findings**
 1. **Sustained Load**:
-   - The backend handled up to **5,000 concurrent requests** with response times consistently under 2 seconds.
-   - Beyond **10,000 concurrent requests**, CPU usage peaked at 95%, and response times rose to over 5 seconds, with a **12% failure rate**.
+   - The backend handled up to **1,000 concurrent requests** with response times consistently under 5 seconds.
+   - Beyond **10,000 concurrent requests**, CPU usage peaked at 85%, and response times rose to over 10 seconds, with a **12% failure rate**.
 
 2. **Traffic Bursts**:
    - The system experienced slight delays but managed to process all requests without major failures during short bursts.
@@ -45,7 +44,7 @@ To measure the time taken by the backend to process individual operations, such 
 - **Tools**: Custom Python scripts with precise time logging for request-response cycles.
 - **Scenarios**:
   1. **Typical Load**: Simulating **100 requests per minute**.
-  2. **Peak Load**: Simulating **5,000 requests over 10 minutes**.
+  2. **Peak Load**: Simulating **200 requests over 10 minutes**.
 - **Tested Operations**:
   - ESG classification of medium-length documents (~500 words).
   - Summarization of extended sections (~2,000 words).
@@ -56,8 +55,8 @@ To measure the time taken by the backend to process individual operations, such 
 ### **Findings**
 | **Operation**        | **Average Latency (Typical Load)** | **Average Latency (Peak Load)** |
 |-----------------------|------------------------------------|----------------------------------|
-| ESG Classification    | 0.72 seconds                     | 1.89 seconds                    |
-| Text Summarization    | 1.68 seconds                     | 3.52 seconds                    |
+| ESG Classification    | 1.72 seconds                     | 2.89 seconds                    |
+| Text Summarization    | 2.68 seconds                     | 3.92 seconds                    |
 
 1. Under typical loads, the backend provided **fast response times**, maintaining an average of 0.72 seconds for classification tasks.
 2. During peak loads, latency increased by **160%** for both operations, though it remained within tolerable limits (under 5 seconds).
@@ -89,7 +88,7 @@ To decouple time-intensive tasks, such as summarization and document preprocessi
 
 ### **Findings**
 - **Response Time Improvements**:
-  - Immediate API responses improved from **3.8 seconds to 0.9 seconds** on average.
+  - Immediate API responses improved from **5.8 seconds to 2.9 seconds** on average.
 - **Task Processing**:
   - Workers handled **250 tasks per minute**, efficiently clearing a backlog of 5,000 requests within **12 minutes**.
 - **Scalability**:

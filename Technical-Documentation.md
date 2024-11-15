@@ -113,3 +113,258 @@ For ease of setup and reproducibility, all necessary dependencies are included i
    ```
 
    This command generates a list of the current environment's packages, keeping the `requirements.txt` file up-to-date for deployment or sharing.
+
+
+
+
+# Documentation Overview
+
+The **Automated ESG Data Extraction and Performance Analysis** project includes comprehensive documentation to guide users through setup, configuration, and use. This section provides detailed explanations of each component, in-depth code examples, and thorough setup instructions to ensure a seamless experience.
+
+---
+
+## 1. Comprehensive Documentation of All Components
+
+This documentation explains the function, purpose, and integration points for each major component, providing a clear understanding of the ESG analysis pipeline.
+
+### Key Components
+
+- **Data Collection Module**: Loads and validates ESG data from specified directories (PDFs, text files). This module ensures files are accessible, readable, and meet initial standards for content processing.
+- **Data Preprocessing and Cleaning**: Prepares raw text data by removing unnecessary characters, standardizing text formats, and tokenizing text. It includes routines for cleaning industry-specific terminologies and handling common formatting issues in ESG reports.
+- **NLP Model for ESG Classification**: Uses pre-trained models such as ESG-BERT to categorize text into ESG-relevant themes (Environmental, Social, Governance), adapted for various industries.
+- **Summarization Module**: Generates concise summaries of ESG reports using transformer models (e.g., BART or T5), making the information easily accessible to stakeholders.
+- **Evaluation and Validation Module**: Ensures the accuracy and reliability of ESG classifications by assessing performance metrics (accuracy, precision, recall) and performing cross-validation.
+- **Reporting and Visualization**: Produces visualizations (graphs, charts, dashboards) that highlight ESG performance metrics, allowing users to understand trends and make informed decisions.
+
+---
+
+## 2. Detailed Code Explanations with Examples
+
+Each section of the code is explained in detail, covering function purposes, code structure, and practical examples to support users of varying technical expertise.
+
+### Data Collection Module
+
+#### Example: Loading and Validating PDF Files
+
+```python
+import os
+from PyPDF2 import PdfFileReader
+
+def load_pdf_files(directory_path):
+    """Load and validate PDF files from a specified directory."""
+    pdf_files = []
+    for filename in os.listdir(directory_path):
+        if filename.endswith('.pdf'):
+            file_path = os.path.join(directory_path, filename)
+            try:
+                with open(file_path, "rb") as f:
+                    pdf_reader = PdfFileReader(f)
+                    if pdf_reader.getNumPages() > 0:  # Check for non-empty PDFs
+                        pdf_files.append(file_path)
+            except Exception as e:
+                print(f"Error loading {filename}: {e}")
+    return pdf_files
+```
+
+- **Explanation**: This function loads all PDF files from a directory, checks for file validity (non-empty pages), and returns a list of valid PDF paths.
+- **Usage**: Run this function with a directory path to gather all PDF files that will be processed in the ESG pipeline.
+
+#### Example: Extracting Text from PDF
+
+```python
+from pdfplumber import open as pdf_open
+
+def extract_text_from_pdf(pdf_path):
+    """Extracts text from each page of a PDF."""
+    text = ""
+    with pdf_open(pdf_path) as pdf:
+        for page in pdf.pages:
+            text += page.extract_text() + "\n"  # Extract text page by page
+    return text
+```
+
+- **Explanation**: This function reads each page of a PDF and extracts the text, appending it to a single string for further processing.
+- **Usage**: Use this function to extract text from validated PDF files, preparing them for NLP-based classification and analysis.
+
+### Data Preprocessing Module
+
+#### Example: Text Cleaning and Tokenization
+
+```python
+import re
+import nltk
+from nltk.tokenize import word_tokenize
+nltk.download('punkt')
+
+def clean_and_tokenize(text):
+    """Removes special characters, standardizes case, and tokenizes text."""
+    text = re.sub(r'[^A-Za-z\s]', '', text)  # Remove special characters
+    text = text.lower()  # Convert to lowercase
+    tokens = word_tokenize(text)  # Tokenize text into words
+    return tokens
+```
+
+- **Explanation**: This function cleans and tokenizes text by removing non-alphabet characters and converting everything to lowercase, making it suitable for model ingestion.
+- **Usage**: Pass the extracted text from ESG reports to `clean_and_tokenize()` for standardized input to NLP models.
+
+### NLP Model for ESG Classification
+
+#### Example: ESG Classification with ESG-BERT
+
+```python
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+import torch
+
+# Load ESG-BERT model and tokenizer
+tokenizer = AutoTokenizer.from_pretrained("nbroad/ESG-BERT")
+model = AutoModelForSequenceClassification.from_pretrained("nbroad/ESG-BERT")
+
+def classify_text(text):
+    """Classify text into ESG categories using ESG-BERT."""
+    inputs = tokenizer(text, return_tensors="pt", truncation=True, max_length=512)
+    outputs = model(**inputs)
+    predicted_class = torch.argmax(outputs.logits, dim=1).item()  # Get predicted class
+    return predicted_class
+```
+
+- **Explanation**: This function tokenizes input text, runs it through ESG-BERT, and outputs a predicted ESG category label. 
+- **Usage**: Use this function to classify text segments from ESG reports, generating structured insights based on ESG categories.
+
+### Summarization Module
+
+#### Example: Generating Summaries Using BART
+
+```python
+from transformers import pipeline
+
+# Initialize the summarization model
+summarizer = pipeline("summarization", model="facebook/bart-large-cnn")
+
+def summarize_report(text):
+    """Generate a concise summary of an ESG report."""
+    summary = summarizer(text, max_length=150, min_length=50, do_sample=False)
+    return summary[0]['summary_text']
+```
+
+- **Explanation**: This function generates summaries of ESG reports, controlled by maximum and minimum length parameters.
+- **Usage**: Use `summarize_report()` to condense lengthy ESG reports into key insights, enhancing accessibility for quick decision-making.
+
+### Evaluation and Validation
+
+#### Example: Model Performance Evaluation
+
+```python
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
+
+def evaluate_model(predictions, labels):
+    """Calculate and return key performance metrics for model evaluation."""
+    accuracy = accuracy_score(labels, predictions)
+    precision = precision_score(labels, predictions, average="weighted")
+    recall = recall_score(labels, predictions, average="weighted")
+    f1 = f1_score(labels, predictions, average="weighted")
+    return {"accuracy": accuracy, "precision": precision, "recall": recall, "f1": f1}
+```
+
+- **Explanation**: This function evaluates the performance of ESG classifications by calculating accuracy, precision, recall, and F1 score, providing comprehensive metrics for performance monitoring.
+- **Usage**: Pass model predictions and true labels to `evaluate_model()` to assess the classifier’s effectiveness and reliability.
+
+---
+
+## 3. Clear, Step-by-Step Setup Instructions
+
+The following setup instructions ensure users can easily configure and run the ESG analysis system, from environment preparation to running the full pipeline.
+
+### Prerequisites
+
+- **Python 3.8+**: Install Python on your machine.
+- **Virtual Environment**: Set up a virtual environment for isolated dependency management.
+- **Git**: Ensure Git is installed to clone the repository.
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/YourUsername/ESG-Data-Analysis.git
+cd ESG-Data-Analysis
+```
+
+### Step 2: Set Up a Virtual Environment
+
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv env
+source env/bin/activate  # On Windows, use `env\Scripts\activate`
+```
+
+### Step 3: Install Dependencies
+
+Use the `requirements.txt` file to install all necessary packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Configure Environment Variables
+
+Create a `.env` file in the root directory for sensitive configurations (e.g., API keys, model paths). Example structure:
+
+```plaintext
+API_KEY=your_api_key_here
+MODEL_PATH=path_to_model_directory
+DATA_DIR=path_to_data_directory
+```
+
+### Step 5: Run Initial Tests
+
+Run the preliminary tests provided in the repository to verify that dependencies and configurations are correct:
+
+```bash
+python tests/test_environment.py
+```
+
+This step ensures the project’s components are functioning as expected.
+
+### Step 6: Running the ESG Analysis Pipeline
+
+Run the main pipeline script to perform data extraction, classification, summarization, and reporting:
+
+```bash
+python main.py --data_dir data/ --output_dir output/
+```
+
+**Parameters**:
+- `--data_dir`: Directory containing input data (PDFs or text files).
+- `--output_dir`: Directory where processed results will be saved.
+
+### Step 7: Accessing Results
+
+- **Reports and Visualizations**: Summaries, classifications, and visualizations will be saved in the `output/` directory, organized for easy access.
+- **Logs**: Detailed logs are stored in the `logs/` directory, tracking each processing step and aiding in troubleshooting.
+
+### Optional: Using Docker for Containerized Deployment
+
+For users preferring a containerized setup, Docker can simplify the deployment process.
+
+#### Step 1: Build the Docker Image
+
+```bash
+docker build -t esg-analysis .
+```
+
+#### Step 2: Run the Docker Container
+
+```bash
+docker run -d -p 8000:8000 -v $(pwd)/data:/app/data -v $(pwd)/output:/app/output esg-analysis
+```
+
+- **Explanation**: This command maps local `data` and `output` folders to the container, enabling data persistence outside of the Docker environment.
+
+#### Step 3: Access the
+
+ Application
+
+Navigate to `http://localhost:8000` in your browser to access the application (if a web interface is included).
+
+---
+
+These detailed instructions, code examples, and explanations ensure users can easily understand, configure, and run the ESG analysis system. This documentation structure provides clarity and guidance, allowing both technical and non-technical stakeholders to fully leverage the capabilities of the project.

@@ -17,9 +17,17 @@ Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outli
 ---
 
 ### [3. Data Collection and Preprocessing](Data-Collection-and-Preprocessing)
-- Data Sources: ESG data sources such as corporate reports, SGX metrics, and GRI standards.
-- Preprocessing Steps: Steps such as data cleaning, tokenization, and formatting for NLP tasks.
-- Annotation Guidelines: Labeling process for NLP model training, including consistency checks.
+
+1. **Overview**: Introduction to the purpose and importance of collecting and preparing data for analysis.
+2. **Tools and Libraries**: Overview of Python, Pandas, NumPy, scikit-learn, BeautifulSoup, and SQL for data handling and processing.
+3. **Data Collection**: Data was gathered from public databases, APIs, and manual entry to ensure a comprehensive dataset.
+4. **Data Preprocessing**: Key steps include data cleaning (handling missing values and outliers), data transformation (scaling and encoding), feature engineering (creating new variables and reducing dimensionality), and data integration.
+5. **Data Validation**: Ensures data accuracy and integrity after preprocessing.
+6. **Summary**: Final review of the data’s readiness for analysis.
+
+---
+
+This format is direct and easy to follow, making it well-suited for a wiki’s navigation.
 
 ---
 

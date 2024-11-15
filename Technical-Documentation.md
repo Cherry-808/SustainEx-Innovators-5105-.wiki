@@ -140,8 +140,6 @@ This documentation explains the function, purpose, and integration points for ea
 
 ## 2. Detailed Code Explanations with Examples
 
-Each section of the code is explained in detail, covering function purposes, code structure, and practical examples to support users of varying technical expertise.
-
 ### Data Collection Module
 
 #### Example: Loading and Validating PDF Files
@@ -274,11 +272,6 @@ def evaluate_model(predictions, labels):
 
 The following setup instructions ensure users can easily configure and run the ESG analysis system, from environment preparation to running the full pipeline.
 
-### Prerequisites
-
-- **Python 3.8+**: Install Python on your machine.
-- **Virtual Environment**: Set up a virtual environment for isolated dependency management.
-- **Git**: Ensure Git is installed to clone the repository.
 
 ### Step 1: Clone the Repository
 
@@ -341,7 +334,7 @@ python main.py --data_dir data/ --output_dir output/
 - **Reports and Visualizations**: Summaries, classifications, and visualizations will be saved in the `output/` directory, organized for easy access.
 - **Logs**: Detailed logs are stored in the `logs/` directory, tracking each processing step and aiding in troubleshooting.
 
-### Optional: Using Docker for Containerized Deployment
+### Using Docker for Containerized Deployment
 
 For users preferring a containerized setup, Docker can simplify the deployment process.
 

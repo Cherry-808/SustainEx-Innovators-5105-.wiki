@@ -56,18 +56,18 @@ However, extracting and analyzing ESG information from company reports is often 
 - Feedback Loop: Incorporating user feedback.
 ------
 
-### [10. Technical Documentation](Technical-Documentation)
+### [6. Technical Documentation](Technical-Documentation)
 - Code Structure: Description of main Python scripts, configuration files, and utility modules.
 - Setup Guide: Step-by-step setup and installation.
 - Dependency Management: Usage of `require
 
 ------
 
-### [11. Scalability and Performance Testing](Scalability-and-Performance-Testing)
+### [7. Scalability and Performance Testing](Scalability-and-Performance-Testing)
 
 ---
 
-### [6. Deployment](Deployment)
+### [8. Deployment](Deployment)
 - API Documentation: API endpoints, request/response formats, and examples.
 - Docker Setup: Containerization and deployment instructions.
 
@@ -78,13 +78,13 @@ However, extracting and analyzing ESG information from company reports is often 
 
 ---
 
-### [7. Result](Result)
+### [10. Result](Result)
 - Industry analysis
 - Analytical Findings
 
 ---
 
-### [8. Project Reflections and Development Insights](Project-Reflections-and-Development-Insights)
+### [11. Project Reflections and Development Insights](Project-Reflections-and-Development-Insights)
 - Challenge
 - Mind Map
 

@@ -193,13 +193,12 @@ User satisfaction increased due to tailored outputs that addressed unique needs,
 
 ### **Summary of Iterations**
 
-| **Area**                         | **Key Improvements**                                                                                  | **Result**                                                                                   |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| **Real-Time Updates**             | WebSocket integration, Kafka streaming, buffering systems, and error recovery mechanisms             | Reduced latency by 35% and minimized data gaps by 50%.                                       |
-| **Performance Optimization**      | Cloud-based auto-scaling, model pruning, batch processing, and stress testing                        | Improved processing speed by 40% and ensured consistent performance under high loads.       |
-| **Security and Compliance**       | End-to-end encryption, RBAC, blockchain audit trails, and automated compliance checks                | Enhanced data protection and compliance with GDPR/CCPA, increasing user trust.              |
-| **Custom User Experiences**       | Customizable reports, interactive dashboards, and role-specific templates                            | Increased stakeholder satisfaction by 30% and improved user engagement with tailored outputs. |
-
+| **Area**                      | **Key Improvements**                                                                                  |
+|--------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Real-Time Updates**          | WebSocket integration, Kafka streaming, buffering systems, and error recovery mechanisms             |
+| **Performance Optimization**   | Cloud-based auto-scaling, model pruning, batch processing, and stress testing                        |
+| **Security and Compliance**    | End-to-end encryption, RBAC policies, blockchain audit trails, and automated compliance checks       |
+| **Custom User Experiences**    | Customizable reports, interactive dashboards, role-specific templates, and enhanced visualizations   |
 
 
 

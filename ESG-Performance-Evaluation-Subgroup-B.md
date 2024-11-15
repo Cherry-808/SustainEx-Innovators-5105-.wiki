@@ -1,3 +1,14 @@
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Evaluating ESG Performance](#evaluating-esg-performance)
+3. [Formulation of the Scoring System](#formulation-of-the-scoring-system)
+4. [Industry Benchmarking](#industry-benchmarking)
+5. [Handling Missing Data](#handling-missing-data)
+6. [Summary](#summary)
+
+---
+
 ## Overview
 This section outlines the approach taken to evaluate ESG performance within the new energy sector. By converting ESG report indicators into structured data labels and applying a systematic scoring approach, we assess companies across key dimensions of Environmental (E), Social (S), and Governance (G) performance. The use of weighted metrics, industry benchmarks, and careful handling of data gaps enables a robust, comparable ESG evaluation.
 

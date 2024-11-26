@@ -1,6 +1,6 @@
 # Project Wiki
 
-Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outline of the project documentation. Click on each link to navigate to the respective section.
+Welcome to the ESG Data Extraction and Analysis Project Wiki. Below is the outline of the project documentation. **Click on each link to navigate to the respective section.**
 
 ---
 
